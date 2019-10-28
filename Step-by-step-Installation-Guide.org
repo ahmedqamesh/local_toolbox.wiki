@@ -1,7 +1,7 @@
 The following step-by-step installation guide explains in detail how you can setup under Windows, Linux or OS X operating system. This guide addresses users, that do not have python or git experience.
 Make an Installation Directory for all the installed packages
 
-1. **Installing Miniconda Python**
+1. ***Installing Miniconda Python***
 Miniconda Python is a Python distribution providing a simple to use package manager to install lots of Python packages for data analysis, plotting and I/O.
 Download and install Miniconda by following this link: [Continuum Miniconda](https://docs.conda.io/en/latest/miniconda.html). 
 Note: We strongly recommend installing a 64-bit operating system.
