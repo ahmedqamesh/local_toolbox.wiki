@@ -29,21 +29,3 @@ Goto Window → Preferences → PyDev → Interpreters→ Python Interpreter and
 Select the Python executable in /home//miniconda/bin/ on Linux or c:\Miniconda\ on Windows (optionally use the Miniconda/env// folder if you are using Miniconda environments) and press the OK button. Everything is set up automatically.
 More details are given here. https://docs.continuum.io/anaconda/ide_integration/
 
-----
-
-
-
-----
-
-
-
-----
-
-
-
-----
-
-
-
-----
-
