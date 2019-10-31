@@ -2,11 +2,12 @@ The following step-by-step installation guide explains in detail how you can set
 Make an Installation Directory for all the installed packages
 
 1. *Installing Miniconda Python*
+
 Miniconda Python is a Python distribution providing a simple to use package manager to install lots of Python packages for data analysis, plotting and I/O.
 Download and install Miniconda by following this link: [Continuum Miniconda](https://docs.conda.io/en/latest/miniconda.html). 
 Note: We strongly recommend installing a 64-bit operating system.
- 
-2. **Installing C++ Compiler**
+
+2. *Installing C++ Compiler*
 Linux: Install gcc via package manager, e.g. on Ubuntu run:
 sudo apt-get install build-essential
 Windows: Install Microsoft Visual C++ Compiler for Python 2.7
