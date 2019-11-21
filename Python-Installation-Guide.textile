@@ -13,6 +13,12 @@ Download and install Miniconda by following this link:"Continuum Miniconda":http
 Eclipse is a state of the art Integrated Development Environment (IDE) for almost every important software programming language (JAVA, C++, Python, Fortran, Ruby, Mathematica). It has a plug in system to extend the development environment. PyDev is the Python IDE plugin for Eclipse.
 ## Eclipse needs a Java runtime environment (JRE) and will not start if this is not installed. 
 *Windows*: It is recommend to use the Eclipse 32-bit version, even on a 64-bit machine. Since Eclipse 64-bit needs JRE 64-bit and Oracle JRE 64-bit does not provide automatic updates. This puts the PC at risk of viruses.
+To install *JAVA*
+<pre><code>sudo add-apt-repository ppa:webupd8team/java
+sudo apt update
+sudo apt-get update
+</code></pre>This command will install the Java Runtime Environment (JRE).
+<pre><code>sudo apt-get install default-jre</code></pre>
 ## Download the Eclipse installer from "Eclipse Homepage":https://www.eclipse.org/downloads/ and choose Eclipse for _C/C++_ developers during installation.
 ## Eclipse asks for a workspace path where the projects will be located on your hard drive. Standard settings are sufficient.
 ## Close the welcome screen.
