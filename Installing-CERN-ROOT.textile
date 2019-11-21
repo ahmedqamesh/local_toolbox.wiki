@@ -1,0 +1,58 @@
+# *Installing Dependencies*
+Fist thing to do it to install ROOT is to get the proper dependencies. Dependencies are the underlying programs a computer needs in order to build new programs.
+For *OS X* Xcode command line tools are needed
+<pre><code>xcode-select --install</code></pre>For *Ubuntu* we will install GCC as well as a few other dependencies needed for graphical displays. Instead of using Xcode on Ubuntu though we will use a package manager.The default package manager can be used with the apt-get command in a terminal.
+<pre><code>sudo apt-get install git cmake dpkg-dev python-dev make g++ gcc binutils libx11-dev libxpm-dev libxft-dev libxext-dev</code></pre>To enable all the features of ROOT you can also install the optional dependencies.
+<pre><code>sudo apt-get install gfortran libssl-dev libpcre3-dev xlibmesa-glu-dev libglew1.5-dev libftgl-dev libmysqlclient-dev libfftw3-dev graphviz-dev libavahi-compat-libdnssd-dev libldap2-dev libxml2-dev libkrb5-dev libgsl0-dev libqt4-dev</code></pre>
+# *Installing ROOT*
+To install ROOT you will need to go to the Root website "Root Website":https://root.cern.ch/content/release-61804
+or The entire ROOT source can be obtained from our public Git repository: 
+<pre><code>git clone http://github.com/root-project/root.git</code></pre>
+# *Choosing a Version*
+The ROOT developers follow the principle of “release early and release often”. The recent version in the time of this Twiki is *v6-18-04* which can be simply checked using
+<pre><code>cd root git checkout -b v6-18-04 v6-18-04</code></pre>
+# *Installing and Building the Source from a Compressed File*
+To install the ROOT source you can download the tar file containing all the source files from the ROOT website. ## Unpack the source tar file, this creates directory *root*:
+<pre><code>tar zxvf root_v5.30.xx.source.tar.gz</code></pre>
+## Make a directory for building 
+<pre><code>mkdir build
+cd build</code></pre>
+## inside your *build* directory, Run cmake and make
+<pre><code>cmake ../root
+make -j8
+sudo make install
+</code></pre>
+## To run *root*
+<pre><code>source bin/thisroot.sh</code></pre>Then simply write<pre><code>root</code></pre> in the terminal.
+Now you should be able to run the interactive ROOT session with command root in this terminal, but if you open a new terminal you’ll notice you won’t be able to run ROOT. To solve this we’ll have to either source ROOT in every new terminal, or have the computer automatically source ROOT when you open a new terminal. To do this you need to edit your bashrc file, on *linux* you can use nano ~/.bashrc and on *OS X* nano ~/.bash_profile and add to the end of the file:
+<pre><code># Root Libraries
+export ROOTSYS=/usr/local/root
+source /home/qamesh/Installations/root_installer/Source/build/bin/thisroot.sh
+export PATH=$ROOTSYS/bin:$PATH
+export LD_LIBRARY_PATH=$ROOTSYS/lib$LD_LIBRARY_PATH
+</code></pre>Now you should be able to open a new terminal and type root to make sure everything is working. To check if ROOT is also installed for python properly you can run an interactive session and try to import ROOT:
+<pre><code>import ROOT</code></pre>
+
+# Set up Eclipse for ROOT
+When running any project,  Eclipse needs to know where ROOT’s shared libraries are located.
+This is done by setting environmental variables under:
+## Go to Preferences → C/C++ → Build → Environment. 
+&nbsp;
+!{width:400px}https://github.com/ahmedqamesh/MyWorkSpace/blob/master/images/EclipsePreferences.png!
+&nbsp;
+Then do the following
+ - Add $ROOTSYS variable and its value.
+ - Add $PATH variable. 
+Eclipse needs this path because it will run gdb and Makefile, which involves executing root-config and rootcling.
+ - For *macoS* Add $DYLDLIBRARYPATH, or for or *Linux* add $LDLIBRARYPATH.
+&nbsp;
+!{width:400px}https://github.com/ahmedqamesh/MyWorkSpace/blob/master/images/EclipseEnvironment.png!
+&nbsp;
+## Go to PyDeV -> Interpreters -> python interpreter and add the lib path in the *libraries*:
+&nbsp;
+!{width:400px}https://github.com/ahmedqamesh/MyWorkSpace/blob/master/images/PythonLibraries.png!
+&nbsp;
+## Go to PyDeV -> Interpreters -> python interpreter and add the LDLIBRARYPATH & ROOTSYS in the *environment*
+&nbsp;
+!{width:400px}https://github.com/ahmedqamesh/MyWorkSpace/blob/master/images/Pythonenvironment.png!
+&nbsp;
