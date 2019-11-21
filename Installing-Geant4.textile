@@ -10,3 +10,7 @@ http://physics.nist.gov/cgi-bin/Xcom/xcom3_1
 http://physics.nist.gov/PhysRefData/Xcom/html/xcom1.html
 ## X-ray transition energies by element(s), transition(s), and/or energy/wavelength range. 
 https://physics.nist.gov/PhysRefData/XrayTrans/Html/search.html
+
+# Geant4 installation
+
+wget http://geant4.cern.ch/support/source/geant4.10.01.p01.tar.gz cmake -DGEANT4USEGDML=ON -DGEANT4INSTALLDATA=ON -DGEANT4USEG3TOG4=ON -DGEANT4USEOPENGLX11=ON -DCMAKEINSTALLPREFIX=/home/silab62/HEP/geant4.10.01-install -DGEANT4BUILDMULTITHREADED=ON -DGEANT4USEQT=ON -DCLHEPROOT_DIR=/home/silab62/HEP/Tools/clhep/install ../geant4.10.01.p01 make -j make install source /home/silab62/HEP/geant4-install/bin/geant4.sh
