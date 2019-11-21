@@ -35,8 +35,12 @@ Network mask 255.255.255.0</code></pre>To check the connection you can either us
 Firefox, etc.) by using<pre><code>http://192.168.1.254 </code></pre>*Note*: The PC used for the configuration must be in the 192.168.1.x network. For example, the following Configuration can be used<pre><code>The static IP address 192.168.1.2
 the subnet mask 255.255.255.0</code></pre> If necessary the settings of the network interface on
 the configuration pc has to be changed temporarily.
-## For *UBuntu*: 
-First make sure that the Ethernet connection is set to Automatic (*DHCP*) 
+## For *Ubuntu*: 
+This is a preferred way of setting the static IP address and *DHCP* on Ubuntu Desktop.<p align="center">
+  <img src="https://github.com/ahmedqamesh/MyWorkSpace/blob/master/images/linuxIP.png" width="500" title="">
+</p>Click on top right network icon and select settings corresponding to the network interface you wish to assign with the static IP address.<p align="center">
+  <img src="https://github.com/ahmedqamesh/MyWorkSpace/blob/master/images/linuxconnect.png" width="500" title="">
+</p>First make sure that the Ethernet connection is set to Automatic (*DHCP*).
 <p align="center">
   <img src="https://github.com/ahmedqamesh/MyWorkSpace/blob/master/images/EthernetConnection.png" width="500" title="">
 </p>
@@ -54,15 +58,5 @@ Now,check the connection using the terminal
 Firefox, etc.) by using<pre><code>http://192.168.1.254 </code></pre>
 If there is no communication visit the page "FAQ":http://www.anagate.de/en/support/FAQ.htm
 
-
-===============================================
-Installing OPCUA package
-Make sure that your Python installation also contains pip. In the top level directory of this repository (where the file setup.py lies) use it to install the package.
-pip install .
-If you want to modify the code then use
-pip install -e .
-
-
-
-
-
+# *Installing OPCUA package itself*
+Make sure that your Python installation also contains pip. In the top level directory of this repository (where the file setup.py lies) use it to install the package.<pre><code>pip install .</code></pre>If you want to modify the code then use<pre><code>pip install -e .</code></pre>
