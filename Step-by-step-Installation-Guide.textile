@@ -19,17 +19,30 @@ Eclipse is a state of the art Integrated Development Environment (IDE) for almos
 ## Eclipse asks for a workspace path where the projects will be located on your hard drive. Standard settings are sufficient.
 ## Close the welcome screen.
 ## Install the PyDev plugin by clicking on Help → Install New Software . Press add and fill the form (name = PyDev, location = http://pydev.org/updates):
-
-<img src = "images/PyDev.jpg">
+&nbsp;
+!{width:400px}https://github.com/ahmedqamesh/MyWorkSpace/blob/master/images/PyDev.jpg!
+&nbsp;
 Select PyDev and install (accept license agreement and trust the certificate).
-Add PyDev perspective to Eclipse and select it. The button is located in the upper rigt corner:
-<img src = "images/Perspective.jpg">
-Goto Window → Preferences → PyDev → Interpreters→ Python Interpreter and press new.
-<img src = "images/AnacondaSetup1.jpg">
+## Add PyDev perspective to Eclipse and select it. The button is located in the upper rigt corner:
+&nbsp;
+!{width:400px}https://github.com/ahmedqamesh/MyWorkSpace/blob/master/images/Perspective.jpg!
+&nbsp;
+## Goto Window → Preferences → PyDev → Interpreters→ Python Interpreter and press new.
+&nbsp;
+!{width:400px}https://github.com/ahmedqamesh/MyWorkSpace/blob/master/images/AnacondaSetup1.png!
+&nbsp;
 Select the Python executable in /home//miniconda/bin/ on Linux or c:\Miniconda\ on Windows (optionally use the Miniconda/env// folder if you are using Miniconda environments) and press the OK button. Everything is set up automatically.
-More details are given here. https://docs.continuum.io/anaconda/ide_integration/
-
-
-***
-
-***
+# *Installing Required Packages*
+## Installing Python Packages
+Open a console and type one by one:
+<pre>conda update conda</pre><pre>conda update &#45;&#45;all</pre><pre>conda install python=2.7 bitarray contextlib2 cython ipython matplotlib mock nose numba numpy pyqt pyserial pytables pyyaml pyzmq qtpy scipy</pre><pre>pip install progressbar-latest pyvisa pyvisa-py git+https://github.com/pyqtgraph/pyqtgraph.git@pyqtgraph-0.10.0</pre>On *Windows* additionally run:
+<pre>conda install pywin32</pre>*Note:* Updating packages requires the following commands:
+First run<pre>conda update conda</pre>to update conda itself and then<pre>conda update &#45;&#45;all</pre>or<pre>pip install -U &#45;&#45;no-deps [package name]</pre>to update a single package.
+## Installing Packages for USB support (libusb, PyUsb and pySiLibUsb)
+The installation process is described in the "pySiLibUSB wiki":https://github.com/SiLab-Bonn/pySiLibUSB/wiki.
+*Linux*: If you run a Linux based operating system, a udev rule has to be provided to change device permission. Please read the pySiLibUSB wiki carefully.
+*Note:* Only required for USBpix2. Other supported readout hardware uses "SiTCP":https://sitcp.bbtech.co.jp.
+## Installing Basil
+Basil (package name _basil_daq_) is required for pyBAR and is used to access the test setup hardware. The latest stable version
+is automatically installed, when the pyBAR setup is ran. You do not have to do anything at this point.
+&nbsp;
