@@ -1,6 +1,5 @@
 # *What is OPCUA*
-*OPC UA* (short for O pen P latform C ommunications U nited A rchitecture) is a standard that defines the communication of data between devices (machine-to-machine or computer-to-machine communication) from different manufactures. Transmitted data may be digital or analog. 
-Communication Is happening as follow:
+*OPC UA* (short for O pen P latform C ommunications U nited A rchitecture) is a standard that defines the communication of data between devices (machine-to-machine or computer-to-machine communication) from different manufactures. Transmitted data may be digital or analog. Communication Is happening as follow:
 ## The devices are connected to Computer via proper industrial communication mode [eg profibus, industrial Ethernet, HART, etc].
 ## The data is accessed through a scada or dcs and  here comes the role of OPC server.
 ## The OPC server can communicate with one or more OPC clients.
