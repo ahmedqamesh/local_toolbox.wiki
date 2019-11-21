@@ -46,7 +46,3 @@ First run<pre>conda update conda</pre>to update conda itself and then<pre>conda 
 The installation process is described in the "pySiLibUSB wiki":https://github.com/SiLab-Bonn/pySiLibUSB/wiki.
 *Linux*: If you run a Linux based operating system, a udev rule has to be provided to change device permission. Please read the pySiLibUSB wiki carefully.
 *Note:* Only required for USBpix2. Other supported readout hardware uses "SiTCP":https://sitcp.bbtech.co.jp.
-## Installing Basil
-Basil (package name _basil_daq_) is required for pyBAR and is used to access the test setup hardware. The latest stable version
-is automatically installed, when the pyBAR setup is ran. You do not have to do anything at this point.
-&nbsp;
