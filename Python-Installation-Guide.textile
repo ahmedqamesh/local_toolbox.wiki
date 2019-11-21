@@ -1,5 +1,3 @@
-h1. Step-by-step Installation Guide
-
 The following step-by-step installation guide explains in detail how you can setup under Windows, Linux or OS X operating system. This guide addresses users, that do not have python or git experience.
 Make an Installation Directory for all the installed packages.
 # *Installing Miniconda Python* 
