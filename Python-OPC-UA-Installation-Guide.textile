@@ -54,8 +54,7 @@ Netmask 255.255.255.0</code></pre>
   <img src="https://github.com/ahmedqamesh/MyWorkSpace/blob/master/images/AnagateConnection.png" width="500" title="">
 </p>
 Now,check the connection using the terminal
-<pre><code>ping 192.168.1.254</code></pre>Or use a standard browser (Internet Explorer,
-Firefox, etc.) by using<pre><code>http://192.168.1.254 </code></pre>
+<pre><code>ping 192.168.1.254</code></pre>Or use a standard browser (Internet Explorer, Firefox, etc.) by using<pre><code>http://192.168.1.254 </code></pre>
 If there is no communication visit the page "FAQ":http://www.anagate.de/en/support/FAQ.htm
 
 # *Installing OPCUA package itself*
