@@ -1,13 +1,10 @@
 Since you are in this page, it means that you have already installed our "OPCUA server":https://github.com/ahmedqamesh/OPCUA for the "DCS":https://twiki.cern.ch/twiki/bin/viewauth/Atlas/DetectorControlSystemMainPage Controller .
-Assuming that the server is working with no Errors after following the instructions at "Python OPC UA Installation Guide
-":https://github.com/ahmedqamesh/MyWorkSpace/wiki/Python-OPC-UA-Installation-Guide . The next step will be to read the data from the OPCUA server, for this you need OPCUA client.
+Assuming that the server is working with no Errors after following the instructions at "Python OPC UA Installation Guide":https://github.com/ahmedqamesh/MyWorkSpace/wiki/Python-OPC-UA-Installation-Guide . The next step will be to read the data from the OPCUA server, for this you need OPCUA client.
 The OPCUA client will act exactly as the script "client_test.py":https://github.com/ahmedqamesh/OPCUA/blob/master/client_test.py does.
-To check that:
-# Open a terminal and run the original OPCUA server
+To check that:# Open a terminal and run the original OPCUA server
 <pre><code>DCSControllerServer -A # the command will run the Server using Anagate CAN interface </code></pre>The following screen shows that the communication is running<p align="center">
   <img src="https://github.com/ahmedqamesh/OPCUA/blob/master/images/DCSAnagateCANinterface.png" title="">
-</p>
-# Open a new terminal (or use *Eclipse*) to run the script "client_test.py":https://github.com/ahmedqamesh/OPCUA/blob/master/client_test.py
+</p># Open a new terminal (or use *Eclipse*) to run the script "client_test.py":https://github.com/ahmedqamesh/OPCUA/blob/master/client_test.py
 This will print *time, ADCTRIM, NodeID, Status* continuously.<p align="center">
   <img src="https://github.com/ahmedqamesh/OPCUA/blob/master/images/OPCUAclientmsg.png" title=""></p>
 There are many OPC UA client tools with a large range of functions which supports OPC UA features such as DataAccess, Alarms & Conditions, Historical Access and the call of OPC UA methods with a graphical User interface. (eg. "Softing OPCUA client tool":https://data-intelligence.softing.com/de/produkte/opc-software-plattform/opc-ua-demo-client/#tx-dftabs-tabContent0 , "integration objects OPCUA client tool":https://integrationobjects.com/opc-products/opc-free-tools/opc-ua-client/ , "UaExpert client tool":https://www.unified-automation.com/de/produkte/entwicklerwerkzeuge/uaexpert.html , etc...). For our project we recommend "UaExpert client tool":https://www.unified-automation.com/de/produkte/entwicklerwerkzeuge/uaexpert.html .
@@ -16,9 +13,3 @@ The following screen should appear to you<p align="center">
   <img src="https://github.com/ahmedqamesh/OPCUA/blob/master/images/UAexpertFirst.png" title=""></p>
 You can drag the same information accessed using the script "client_test.py":https://github.com/ahmedqamesh/OPCUA/blob/master/client_test.py by simply drag the objects one after the other into the Document Window<p align="center">
   <img src="https://github.com/ahmedqamesh/OPCUA/blob/master/images/UAexpertDrag.png" title=""></p>
-
-
-
-
-
-
