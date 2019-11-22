@@ -53,7 +53,7 @@ This is a preferred way of setting the static IP address and *DHCP* on Ubuntu De
 </p>
 With Dynamic Host Configuration Protocol (*DHCP*) it is easy to supply IP addresses to any host on the internal network as shown:
 <p align="center">
-  <img src="https://github.com/ahmedqamesh/MyWorkSpace/blob/master/images/AnagateDHCP.png" width="500" title="">
+  <img src="/images/AnagateDHCP.png" width="500" title="">
 </p>
 Second: The *Anagate* network is set to <pre><code>IP address 192.168.1.254
 Netmask 255.255.255.0</code></pre>
