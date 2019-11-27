@@ -9,8 +9,6 @@ For *OS X* Xcode command line tools are needed
 <pre><code>sudo apt-get install xfsprogs #(xfs xfstt) sudo apt-get install t1-xfree86-nonfree ttf-xfree86-nonfree ttf-xfree86-nonfree-syriac xfonts-75dpi xfonts-100dpi</code></pre>
 ## *Other Dependancies*
 <pre><code>sudo apt install cmake sudo apt-get install git dpkg-dev make g++ gcc binutils libx11-dev libxpm-dev libxft-dev libxext-dev sudo apt-get install build-essential git subversion sudo apt-get install gfortran libssl-dev libpcre3-dev xlibmesa-glu-dev libglew1.5-dev libftgl-dev libmysqlclient-dev libfftw3-dev sudo apt-get install libcfitsio-dev graphviz-dev libavahi-compat-libdnssd-dev libldap2-dev python-dev libxml2-dev libkrb5-dev libgsl0-dev libqt4-dev ccache</code></pre>
-
-
 # *Installing ROOT*
 To install ROOT you will need to go to the Root website "Root Website":https://root.cern.ch/content/release-61804
 or The entire ROOT source can be obtained from our public Git repository: 
