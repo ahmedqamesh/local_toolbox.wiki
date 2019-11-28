@@ -1,8 +1,9 @@
 # *Fit libraries*
-## lmfit
+## *lmfit*
 Lmfit provides a high-level interface to non-linear optimization and curve fitting problems for Python. It builds on and extends many of the optimization methods of scipy.optimize. Initially inspired by (and named for) extending the Levenberg-Marquardt method from. For more information Follow the "Link":https://lmfit.github.io/lmfit-py/
 For installation
 <pre><code>pip install lmfit</code></pre>
 # *VirtualBox on CentOS 7*
 Follow the Instruction in the Link "VirtualBox on CentOS 7":https://www.itzgeek.com/how-tos/linux/centos-how-tos/install-virtualbox-4-3-on-centos-7-rhel-7.html.
-
+## *kafe*
+kafe is a data fitting framework designed for use in undergraduate physics lab courses. It provides a basic Python toolkit for fitting models to data as well as visualisation of the data and the model function.<pre><code>pip install kafe</code></pre>
