@@ -5,10 +5,10 @@ h1. Git Commands
 From *Terminal*<pre><code>git status # to see the changes
 git add -a # will add all the changes
 git commit # to write your comment
-git push # push to the origin</code></pre>From *Eclipse*
-Git staging 
-Commit message
-Team >> push to upstram
+git push # push to the origin</code></pre>
+From *Eclipse*
+## Git staging >> Commit message.
+## Team >> push to upstram.
 # *Copy a remote project into your own rep*
 ## clone the project into your local machine
 <pre><code>git clone master https://github.com/ahmedqamesh/MyWorkSpace.git </code></pre>
@@ -21,10 +21,10 @@ Team >> push to upstram
 The screen you should be seeing now on Github is titled 'Quick setup — if you’ve done this kind of thing before'.
 ### Copy the link in the input right beneath the title, it should look something like this: https://github.com/mindplace/test-repo.git This is the web address that your local folder will use to push its contents to the remote folder on Github.
 ### Go back to your project in the terminal/command line.
-## In your terminal/command line, type <pre><code>git remote add origin [copied web address]</code></pre>Example: git remote add origin https://github.com/mindplace/test-repo.git
+## In your terminal/command line, type <pre><code>git remote add origin [copied web address]</code></pre>*Example*: git remote add origin https://github.com/mindplace/test-repo.git
 ## Push your branch to Github: <pre><code>git push origin master</code></pre>
 ## Go back to the folder/repository screen on Github that you just left, and refresh it. The title 'Quick setup — if you’ve done this kind of thing before' should disappear, and you should see your files there.
-# Permanently authenticating with Git repositories
+# *Permanently authenticating with Git repositories*
 Run following command to enable credential caching:
 <pre><code>git config credential.helper store
 git push
