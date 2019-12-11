@@ -1,6 +1,53 @@
-# Important Links
-## Geant4 :
-http://geant4.cern.ch/support/download.shtml 
+# *Installing Required Packages for Geant4*
+• Installation of build-essential. In Terminal set:<pre><code>sudo apt-get install build-essential</code></pre>• *Installation of Cmake*<pre><code>wget http://www.cmake.org/files/v3.5/cmake-3.5.0-rc2.tar.gz
+tar xf cmake-3.5.0-rc2.tar.gz
+cd cmake-3.5.0-rc2
+./configure
+make
+sudo make install</code></pre>• *X11 Xmu library*
+For *Ubuntu*:<pre><code>sudo apt-get install libxaw7-dev libxaw7</code></pre>For *CentOs7*:<pre><code>yum install libXmu-devel</code></pre>• *Qt User Interface and Visualization*.
+For *Ubuntu*:<pre><code>wget http://download.qt.io/official_releases/qt/5.0/5.0.2/qt-linux-opensource-5.0.2-x86_64-offline.run
+chmod +x qt-linux-opensource-5.0.2-x86_64-offline.run
+./qt-linux-opensource-5.0.2-x86_64-offline.run</code></pre> *Note*: if error “qmake: could not exec '/usr/lib/x86_64-linux-gnu/qt4/bin/qmake': No such file or directory” execute in
+Terminal:<pre><code>sudo apt-get install qt5-default</code></pre>
+For *CentOs7*:<pre><code>sudo yum groupinstall "C Development Tools and Libraries"
+sudo yum install mesa-libGL-devel</code></pre>• *MesaGL headers and libraries*
+For *Ubuntu*:<pre><code>sudo apt-get install mesa-common-dev
+sudo apt-get install libglu1-mesa-dev -y</code></pre>For *CentOs7*:<pre><code>yum install mesa-libGL</code></pre>• *Motif User Interface and Visualization*
+For *CentOs7*:<pre><code>yum install motif</code></pre>• *OpenGL headers and libraries*
+For *CentOs7*:<pre><code>yum install freeglut-devel</code></pre>
+• *Xerces-C++ headers and libraries*<pre><code>wget http://www.eu.apache.org/dist//xerces/c/3/sources/xerces-c-3.1.2.tar.gz
+tar xf xerces-c-3.1.2.tar.gz
+cd xerces-c-3.1.2
+./configure
+make
+sudo make install</code></pre>
+For *CentOs7*:<pre><code>yum install xerces-c</code></pre>• *Installation of CLHEP*
+CLHEP is intended to be a set of HEP-specific foundation and utility classes such as random generators, physics vectors, geometry and linear algebra. CLHEP is structured in a set of packages independent of any external package.
+For Installatoion:<pre><code>mkdir CLHEP
+cd CLHEP
+mkdir build install source</code></pre>Download the package from "CLHEP Download Page":http://proj-clhep.web.cern.ch/proj-clhep/DISTRIBUTION/ then copy it into your *source* directory.
+go to your *build* directory<pre><code>cd build
+mkdir clhep
+cd clhep</code></pre>CMake can then be used to compile CLHEP:<pre><code>cmake ../../source/clhep_source/
+ccmake .</code></pre>The command ccmake . opens an interactive GUI that can be used to specify installation options. change CMAKE_INSTALL_PREFIX as follows:<pre><code>change CMAKE_INSTALL_PREFIX /PATH/TO/clhep/install/</code></pre>Then choose *c to configure* then *g to generate and exit*
+The software can then be installed using the usual commands:<pre><code>make
+make install</code></pre>An alternative way for installation is available at "CLHEP Project":https://gitlab.cern.ch/CLHEP/CLHEP
+# *Downloading Geant4 Software*
+Download geant4 from<pre><code>http://geant4.cern.ch/support/download.shtml </code></pre> or for our tutorial we use *geant4.10.01.p01*<pre><code>wget http://geant4.cern.ch/support/source/geant4.10.01.p01.tar.gz </code></pre>
+# *Building and Installing Geant4 on Linux*
+• Unpack the *Geant4* source package geant4.XX.XX.tar.gz to a location of your choice. For illustration only, this guide will assume it's been unpacked in a directory named */path/to*, so that the Geant4 source package sits in a subdirectory . (geant4.XX.XX means the latest Release of *Geant4*) */path/to/geant4.XX.XX*
+• Inside geant4.XX.XX folder, make the folders: *geant4-install* and *geant4-build*<pre><code>mkdir geant4-install geant4-build</code></pre>• In Terminal go to geant4-build folder<pre><code>cd geant4-build</code></pre>
+# *Geant4 Build Options*
+• In Terminal set:<pre><code>cmake -DCMAKE_INSTALL_PREFIX=/home/dcs/Installations/Geant4/geant4-install -DGEANT4_USE_GDML=ON -DGEANT4_INSTALL_DATA=ON -DGEANT4_USE_G3TOG4=ON -DGEANT4_USE_OPENGL_X11=ON -DGEANT4_BUILD_MULTITHREADED=ON -DGEANT4_USE_QT=ON -DGEANT4_USE_XM=ON -DGEANT4_USE_SYSTEM_EXPAT=OFF /home/dcs/Installations/Geant4/geant4.10.01.p01_source
+make -j
+make install</code></pre> (If there is no OpenGl or Qt drivers in your system this might trigger an error either install them or replace ON by OFF and re-execute).
+• If all went well, add this to your ~/.bashrc<pre><code>if [ -f /yourpath/g4install/bin/geant4.sh ]; then
+. /yourpatht/g4install/bin/geant4.sh
+fi</code></pre>Otherwise you will need to <pre><code>source /home/silab62/HEP/geant4-install/bin/geant4.sh</code></pre>
+
+
+
 ## Attenuation Data:
 http://henke.lbl.gov/optical_constants/ 
 ## mass absorption coeff Low range:
@@ -11,6 +58,22 @@ http://physics.nist.gov/PhysRefData/Xcom/html/xcom1.html
 ## X-ray transition energies by element(s), transition(s), and/or energy/wavelength range. 
 https://physics.nist.gov/PhysRefData/XrayTrans/Html/search.html
 
-# Geant4 installation
 
-wget http://geant4.cern.ch/support/source/geant4.10.01.p01.tar.gz cmake -DGEANT4USEGDML=ON -DGEANT4INSTALLDATA=ON -DGEANT4USEG3TOG4=ON -DGEANT4USEOPENGLX11=ON -DCMAKEINSTALLPREFIX=/home/silab62/HEP/geant4.10.01-install -DGEANT4BUILDMULTITHREADED=ON -DGEANT4USEQT=ON -DCLHEPROOT_DIR=/home/silab62/HEP/Tools/clhep/install ../geant4.10.01.p01 make -j make install source /home/silab62/HEP/geant4-install/bin/geant4.sh
+
+
+
+#Root installation 
+sudo apt-get install git dpkg-dev make g++ gcc binutils libx11-dev libxpm-dev libxft-dev libxext-dev
+sudo apt-get install build-essential git subversion
+sudo apt-get install gfortran libssl-dev libpcre3-dev xlibmesa-glu-dev libglew1.5-dev libftgl-dev libmysqlclient-dev libfftw3-dev cfitsio-dev graphviz-dev libavahi-compat-libdnssd-dev libldap2-dev python-dev libxml2-dev libkrb5-dev libgsl0-dev libqt4-dev ccache
+sudo apt-get install xfs xfstt
+sudo apt-get install t1-xfree86-nonfree ttf-xfree86-nonfree ttf-xfree86-nonfree-syriac xfonts-75dpi xfonts-100dpi
+./configure --all --prefix=/home/silab62/HEP/Tools/root6/install
+make -j 4
+make install
+nano ~/.bashrc
+#Add the line
+source ~/bin/thisroot.sh
+export PATH=$ROOTSYS/bin:$PATH
+export LD_LIBRARY_PATH=$ROOTSYS/lib:$LD_LIBRARY_PATH
+#For Ubuntu 14.04 run: sudo mkdir /usr/include/freetype && sudo cp /usr/include/freetype2/freetype.h /usr/include/freetype/freetype.h
