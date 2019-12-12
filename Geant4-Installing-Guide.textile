@@ -39,7 +39,7 @@ For Installatoion:<pre><code>mkdir CLHEP
 cd CLHEP
 mkdir build install source</code></pre>Download the package from "CLHEP Download Page":http://proj-clhep.web.cern.ch/proj-clhep/DISTRIBUTION/ then copy it into your *source* directory.
 go to your *build* directory<pre><code>cd build
-cmake -DCMAKE_INSTALL_PREFIX=/PATH/TO/clhep/install /home/user/CLHEP/2.3.3.2
+cmake -DCMAKE_INSTALL_PREFIX=/PATH/TO/CLHEP/install /PATH/TO/CLHEP/source/2.3.3.2
 make -j2
 make test
 make install</code></pre>Set environment variables in .bashrc
