@@ -51,7 +51,7 @@ Then do the following
  - Add $ROOTSYS variable and its value.
  - Add $PATH variable. 
 Eclipse needs this path because it will run gdb and Makefile, which involves executing root-config and rootcling.
- - For *macoS* Add $DYLDLIBRARYPATH, or for or *Linux* add $LDLIBRARYPATH.
+ - For *macoS* Add $DYLDLIBRARYPATH, or for or *Linux* add $LD_LIBRAR_YPATH.
 &nbsp;
 !{width:400px}https://github.com/ahmedqamesh/MyWorkSpace/blob/master/images/EclipseEnvironment.png!
 &nbsp;
