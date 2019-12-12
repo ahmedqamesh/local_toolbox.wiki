@@ -63,7 +63,17 @@ If all went well, add this to your ~/.bashrc<pre><code>if [ -f /yourpath/g4insta
 fi</code></pre>or you can simply cop/Paste the path to geant4.sh file<pre><code>source PATH/TO/geant4-install/bin/geant4.sh</code></pre>
 # *Using Geat4*
 ## *Running an example*
-
+To test that your version of Geant4 has been successfully installed we will build and run the basic>B1 example included with the Geant4 install.
+### Create the file *B1-build* on your desktop 
+### Now change your present working directory to /PATH/TO/B1-build by typing the command
+### To build your project type the following command into the terminal<pre><code>cmake -DGeant4_DIR=/PATH/TO/geant4-install/lib64/Geant4-10.0.0 
+/home/your_name/Desktop/Geant4-install/share/Geant4.10.0.1/examples/basic/B1</code></pre>
+### Now type the command<pre><code>make</code></pre>
+### Finally, to open your simulation type the command<pre><code>./exampleB1 </code></pre>
+into the terminal. To run the simulation type the following commands into the terminal:
+<pre><code>Idle> /control/verbose 2
+Idle> /tracking/verbose 1
+Idle> /run/beamOn 10 </code></pre>
 ## *Activate/Deactivate options in Geant4*
 • To *activate* additional options, simply rerun CMake in
 the build directory, passing it the extra options:
