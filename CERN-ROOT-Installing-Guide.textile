@@ -41,17 +41,16 @@ export LD_LIBRARY_PATH=$ROOTSYS/lib$LD_LIBRARY_PATH
 <pre><code>import ROOT</code></pre>
 
 # Set up Eclipse for ROOT
-When running any project,  Eclipse needs to know where ROOT’s shared libraries are located.
+When running any project,  Eclipse needs to know where ROOT’s shared libraries are located. Eclipse needs the path of all the libraries because it will run gdb and Makefile, which involves executing root-config and root_cling.
 This is done by setting environmental variables under:
 ## Go to Preferences → C/C++ → Build → Environment. 
 &nbsp;
 !{width:400px}https://github.com/ahmedqamesh/MyWorkSpace/blob/master/images/EclipsePreferences.png!
 &nbsp;
 Then do the following
- - Add $ROOTSYS variable and its value.
- - Add $PATH variable. 
-Eclipse needs this path because it will run gdb and Makefile, which involves executing root-config and rootcling.
- - For *macoS* Add $DYLDLIBRARYPATH, or for or *Linux* add $LD_LIBRAR_YPATH.
+ - Add *ROOTSYS* variable and its value.
+ - Add *PATH* variable. 
+ - For *macoS* Add *DY_LD_LIBRARY_PATH*, or for *Linux* add *LD_LIBRARY_PATH*.
 &nbsp;
 !{width:400px}https://github.com/ahmedqamesh/MyWorkSpace/blob/master/images/EclipseEnvironment.png!
 &nbsp;
