@@ -39,7 +39,6 @@ export PATH=$ROOTSYS/bin:$PATH
 export LD_LIBRARY_PATH=$ROOTSYS/lib$LD_LIBRARY_PATH
 </code></pre>Now you should be able to open a new terminal and type root to make sure everything is working. To check if ROOT is also installed for python properly you can run an interactive session and try to import ROOT:
 <pre><code>import ROOT</code></pre>
-
 # Set up Eclipse for ROOT
 When running any project,  Eclipse needs to know where ROOT’s shared libraries are located. Eclipse needs the path of all the libraries because it will run gdb and Makefile, which involves executing root-config and root_cling.
 This is done by setting environmental variables under:
@@ -50,7 +49,8 @@ This is done by setting environmental variables under:
 Then do the following
  - Add *ROOTSYS* variable and its value.
  - Add *PATH* variable. 
- - For *macoS* Add *DY_LD_LIBRARY_PATH*, or for *Linux* add *LD_LIBRARY_PATH*.
+ - For *Linux* add *LD_LIBRARY_PATH* or for *macoS* Add *DY_LD_LIBRARY_PATH*.
+In my installation it is as follow<pre><code>2525</code></pre>
 &nbsp;
 !{width:400px}https://github.com/ahmedqamesh/MyWorkSpace/blob/master/images/EclipseEnvironment.png!
 &nbsp;
