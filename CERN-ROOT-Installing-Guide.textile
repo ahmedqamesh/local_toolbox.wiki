@@ -50,7 +50,9 @@ Then do the following
  - Add *ROOTSYS* variable and its value.
  - Add *PATH* variable. 
  - For *Linux* add *LD_LIBRARY_PATH* or for *macoS* Add *DY_LD_LIBRARY_PATH*.
-In my installation it is as follow<pre><code>2525</code></pre>
+In my installation it is as follow:<pre><code>LD_LIBRARY_PATH  /home/qamesh/Installations/Root/build/lib
+ROOTSYS /home/qamesh/Installations/Root/build
+PATH $ROOTSYS/bin</code></pre>
 &nbsp;
 !{width:400px}https://github.com/ahmedqamesh/MyWorkSpace/blob/master/images/EclipseEnvironment.png!
 &nbsp;
@@ -58,7 +60,9 @@ In my installation it is as follow<pre><code>2525</code></pre>
 &nbsp;
 !{width:400px}https://github.com/ahmedqamesh/MyWorkSpace/blob/master/images/PythonLibraries.png!
 &nbsp;
-## Go to PyDeV -> Interpreters -> python interpreter and add the LDLIBRARYPATH & ROOTSYS in the *environment*
-&nbsp;
+## Go to PyDeV -> Interpreters -> python interpreter and add the *LD_LIBRARY_PATH* & *ROOTSYS* AND *PATH* in the *environment*
+In my installation it is as follow:<pre><code>ROOTSYS /home/qamesh/Installations/Root/build
+PATH $ROOTSYS/bin
+LD_LIBRARY_PATH  $ROOTSYS/lib</code></pre>&nbsp;
 !{width:400px}https://github.com/ahmedqamesh/MyWorkSpace/blob/master/images/Pythonenvironment.png!
 &nbsp;
