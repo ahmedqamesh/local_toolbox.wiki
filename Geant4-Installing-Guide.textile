@@ -69,8 +69,7 @@ To test that your version of Geant4 has been successfully installed we will buil
 ### To build your project type the following command into the terminal<pre><code>cmake -DGeant4_DIR=/PATH/TO/geant4-install/lib64/Geant4-10.0.0 
 /home/your_name/Desktop/Geant4-install/share/Geant4.10.0.1/examples/basic/B1</code></pre>
 ### Now type the command<pre><code>make</code></pre>
-### Finally, to open your simulation type the command<pre><code>./exampleB1 </code></pre>
-into the terminal. To run the simulation type the following commands into the terminal:
+### Finally, to open your simulation type the command<pre><code>./exampleB1 </code></pre>To run the simulation type the following commands into the terminal:
 <pre><code>Idle> /control/verbose 2
 Idle> /tracking/verbose 1
 Idle> /run/beamOn 10 </code></pre>
