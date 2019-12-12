@@ -22,7 +22,12 @@ sudo apt-get install libglu1-mesa-dev -y</code></pre>For *CentOs7*:<pre><code>yu
 For *Ubuntu*:<pre><code>sudo apt-get install libxaw7-dev libxaw7</code></pre>For *CentOs7*:<pre><code>yum install libXmu-devel</code></pre>• *Motif User Interface and Visualization*
 For *CentOs7*:<pre><code>yum install motif</code></pre>• *OpenGL headers and libraries*
 For *CentOs7*:<pre><code>yum install freeglut-devel</code></pre>• *expat-devel - Libraries and header*
-For *CentOs7*: <pre><code>yum install expat-devel</code></pre>• *Xerces-C++ headers and libraries*
+For *CentOs7*: <pre><code>yum install expat-devel</code></pre>For *Ubuntu*:<pre><code>wget https://github.com/libexpat/libexpat/releases/download/R_2_2_7/expat-2.2.7.tar.gz
+tar xvfz expat-2.2.7.tar.gz
+cd expat-2.2.7
+./configure --prefix=/usr/local/expat/2_2_7
+make
+make install</code></pre>• *Xerces-C++ headers and libraries*
 For *Ubuntu*:<pre><code>wget http://mirror.checkdomain.de/apache//xerces/c/3/sources/xerces-c-3.2.2.zip
 tar xf xerces-c-3.2.2.zip
 cd xerces-c-3.2.2
