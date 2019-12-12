@@ -30,7 +30,7 @@ make -j8
 sudo make install
 </code></pre>
 ## To run *root*
-<pre><code>source bin/thisroot.sh</code></pre>Then simply write<pre><code>root</code></pre> in the terminal.
+<pre><code>source bin/thisroot.sh</code></pre>Then simply write in the terminal<pre><code>root</code></pre>
 Now you should be able to run the interactive ROOT session with command root in this terminal, but if you open a new terminal you’ll notice you won’t be able to run ROOT. To solve this we’ll have to either source ROOT in every new terminal, or have the computer automatically source ROOT when you open a new terminal. To do this you need to edit your bashrc file, on *linux* you can use nano ~/.bashrc and on *OS X* nano ~/.bash_profile and add to the end of the file:
 <pre><code># Root Libraries
 export ROOTSYS=/usr/local/root
