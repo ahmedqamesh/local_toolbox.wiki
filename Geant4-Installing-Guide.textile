@@ -61,12 +61,15 @@ make install</code></pre>If there is no *OpenGl* or *Qt drivers* in your system 
 If all went well, add this to your ~/.bashrc<pre><code>if [ -f /yourpath/g4install/bin/geant4.sh ]; then
 . /yourpatht/g4install/bin/geant4.sh
 fi</code></pre>or you can simply cop/Paste the path to geant4.sh file<pre><code>source PATH/TO/geant4-install/bin/geant4.sh</code></pre>
-# *Activate/Deactivate options in Geant4*
-• to *activate* additional options, simply rerun CMake in
+# *Using Geat4*
+## *Running an example*
+
+## *Activate/Deactivate options in Geant4*
+• To *activate* additional options, simply rerun CMake in
 the build directory, passing it the extra options:
 You may also directly include the options since the beginning:<pre><code>cmake -DCMAKE_INSTALL_PREFIX=/path/to/geant4.10.02-install -DGEANT4_INSTALL_DATA=ON
 -DGEANT4_USE_OPENGL_X11=ON -DGEANT4_USE_QT=ON /path/to/geant4.10.02</code></pre>
-• If you want to *deactivate* a previously selected option:<pre><code><cd /path/to/geant4_10_02-build
+•  To *deactivate* a previously selected option:<pre><code><cd /path/to/geant4_10_02-build
 cmake -DGEANT4_INSTALL_DATA=ON/code></pre>
 # *Attenuation Data*:
 http://henke.lbl.gov/optical_constants/ 
