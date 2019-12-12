@@ -30,10 +30,7 @@ yum install java-1.8.0-openjdk</code></pre>
 <pre><code>sudo yum group install -y "Development and Creative Workstation"
 wget http://ftp.jaist.ac.jp/pub/eclipse/technology/epp/downloads/release/2019-03/R/eclipse-java-2019-03-R-linux-gtk-x86_64.tar.gz
 tar -zxvf eclipse-java-2019-03-R-linux-gtk-x86_64.tar.gz -C /Installations
-ln -sf /home/dcs/Installations/eclipse/eclipse /usr/bin/eclipse</code></pre>
-Create a Gnome launcher
-<pre><code>vi /usr/share/applications/eclipseide.desktop</code></pre>
-Place the following content in the above file.
+ln -sf /home/dcs/Installations/eclipse/eclipse /usr/bin/eclipse</code></pre>Create a Gnome launcher<pre><code>vi /usr/share/applications/eclipseide.desktop</code></pre>Place the following content in the above file.
 <pre><code>[Desktop Entry]
 Encoding=UTF-8
 Name=Eclipse IDE
@@ -43,8 +40,21 @@ Icon=/home/dcs/Installations/eclipse/icon.xpm
 Categories=Application;Development;Java;IDE
 Version=1.0
 Type=Application
-Terminal=0</code></pre>Start *Eclipse using the command*<pre><code>eclipse</code></pre>
-
+Terminal=0</code></pre>
+### For *Ubuntu* run the following<pre><code>tar xfz ~/Downloads/eclipse-inst-linux64.tar.gz
+~/Downloads/eclipse-installer/eclipse-inst</code></pre>Create a Gnome launcher<pre><code>vi /usr/share/applications/eclipseide.desktop</code></pre>Place the following content in the above file.<pre><code>[Desktop Entry]
+Name=Eclipse JEE Oxygen
+Type=Application
+Exec=/home/qamesh/eclipse/jee-oxygen/eclipse/eclipse
+Terminal=false
+Icon=/home/qamesh/eclipse/jee-oxygen/eclipse/icon.xpm
+Comment=Integrated Development Environment
+NoDisplay=false
+Categories=Development;IDE;
+Name[en]=Eclipse</code></pre>Replace the username (qamesh) with your own account name… also, the Exec = location and icon.xpm should depend on where Eclipse got installed on your system..
+Save the file and exit…
+You should then have a launcher for Eclipse JEE Oxygen… open Dash or the activities overview and search for Eclipse… then launch.
+Start *Eclipse using the command*<pre><code>eclipse</code></pre>
 ## Eclipse asks for a workspace path where the projects will be located on your hard drive. Standard settings are sufficient.
 ## Close the welcome screen.
 ## Install the PyDev plugin by clicking on Help → Install New Software . Press add and fill the form (name = PyDev, location = http://pydev.org/updates):
