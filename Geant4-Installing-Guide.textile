@@ -29,7 +29,7 @@ cd expat-2.2.7
 make
 make install</code></pre>• *Xerces-C++ headers and libraries*
 For *Ubuntu*:<pre><code>wget http://mirror.checkdomain.de/apache//xerces/c/3/sources/xerces-c-3.2.2.zip
-tar xf xerces-c-3.2.2.zip
+unzip xf xerces-c-3.2.2.zip
 cd xerces-c-3.2.2
 ./configure
 make
