@@ -33,7 +33,8 @@ CLHEP is intended to be a set of HEP-specific foundation and utility classes suc
 For Installatoion:<pre><code>mkdir CLHEP
 cd CLHEP
 mkdir build install source</code></pre>Download the package from "CLHEP Download Page":http://proj-clhep.web.cern.ch/proj-clhep/DISTRIBUTION/ then copy it into your *source* directory.
-go to your *build* directory<pre><code>cd build</code></pre>CMake can then be used to compile CLHEP:<pre><code>cmake -DCMAKE_INSTALL_PREFIX=/PATH/TO/clhep/install
+go to your *build* directory<pre><code>cd build
+cmake -DCMAKE_INSTALL_PREFIX=/PATH/TO/clhep/install
 /home/user/CLHEP/2.3.3.2
 make -j2
 make test
