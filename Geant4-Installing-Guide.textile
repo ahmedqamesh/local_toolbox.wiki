@@ -1,6 +1,5 @@
 # *Installing Required Packages for Geant4*
-• Installation of build-essential. In Terminal set:<pre><code>sudo apt-get install build-essential</code></pre>• *Installation of Cmake*
-For *Ubuntu*:<pre><code>wget https://github.com/Kitware/CMake/releases/download/v3.16.1/cmake-3.16.1.tar.gz
+• Installation of build-essential. In Terminal set:<pre><code>sudo apt-get install build-essential</code></pre>• *Installation of Cmake*<pre><code>wget https://github.com/Kitware/CMake/releases/download/v3.16.1/cmake-3.16.1.tar.gz
 tar xf cmake-3.16.1.tar.gz
 cd cmake-3.16.1
 ./configure
