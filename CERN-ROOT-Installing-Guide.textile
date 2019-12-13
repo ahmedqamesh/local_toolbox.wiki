@@ -5,6 +5,13 @@ For *OS X* Xcode command line tools are needed
 <pre><code>xcode-select --install</code></pre>For *Ubuntu* we will install GCC as well as a few other dependencies needed for graphical displays. Instead of using Xcode on Ubuntu though we will use a package manager.The default package manager can be used with the apt-get command in a terminal.
 <pre><code>sudo apt-get install git cmake dpkg-dev python-dev make g++ gcc binutils libx11-dev libxpm-dev libxft-dev libxext-dev</code></pre>To enable all the features of ROOT you can also install the optional dependencies.
 <pre><code>sudo apt-get install gfortran libssl-dev libpcre3-dev xlibmesa-glu-dev libglew1.5-dev libftgl-dev libmysqlclient-dev libfftw3-dev graphviz-dev libavahi-compat-libdnssd-dev libldap2-dev libxml2-dev libkrb5-dev libgsl0-dev libqt4-dev</code></pre>
+For *Centos7*
+<pre><code>yum install -y python git mysql-devel curl curl-devel python python-devel python-pip bzip2 bzip2-devel unzip autoconf automake texinfo gettext gettext-devel libtool freetype freetype-devel libpng libpng-devel sqlite sqlite-devel ncurses-devel mesa-libGLU-devel libX11-devel libXpm-devel libXext-devel libXft-devel libxml2 libxml2-devel motif motif-devel kernel-devel pciutils-devel kmod-devel bison flex perl-ExtUtils-Embed environment-modules tk-devel</code></pre> Optional packages:
+<pre><code>sudo yum install gcc-gfortran openssl-devel pcre-devel \
+mesa-libGL-devel mesa-libGLU-devel glew-devel ftgl-devel mysql-devel \
+fftw-devel cfitsio-devel graphviz-devel \
+avahi-compat-libdns_sd-devel libldap-dev python-devel \
+libxml2-devel gsl-static</code></pre>
 ## *Install font packages*
 <pre><code>sudo apt-get install xfsprogs #(xfs xfstt) sudo apt-get install t1-xfree86-nonfree ttf-xfree86-nonfree ttf-xfree86-nonfree-syriac xfonts-75dpi xfonts-100dpi</code></pre>
 ## *Other Dependancies*
