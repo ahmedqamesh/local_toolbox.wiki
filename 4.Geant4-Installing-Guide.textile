@@ -5,10 +5,10 @@ cd cmake-3.16.1
 ./configure   #./bootstrap
 make
 sudo make install
-vi ~/.bashrc</code></pre>copy the following<pre><code>PATH=/usr/local/bin:$PATH:$HOME/bin</code></pre>check the version using<pre><code>cmake --version</code></pre> Another alternative is to use cmakev3.15.2 using <pre><code>wget https://github.com/Kitware/CMake/releases/download/v3.15.2/cmake-3.15.2.tar.gz</code></pre>• *Qt User Interface and Visualization*.
+vi ~/.bashrc</code></pre>copy the following<pre><code>PATH=/usr/local/bin:$PATH:$HOME/bin</code></pre>check the version using<pre><code>cmake --version</code></pre> Another alternative is to use cmakev3.15.2 using <pre><code>wget https://github.com/Kitware/CMake/releases/download/v3.15.2/cmake-3.15.2.tar.gz</code></pre>• *Qt User Interface and Visualization*. 
 For *Ubuntu*:<pre><code>wget http://download.qt.io/official_releases/qt/5.0/5.0.2/qt-linux-opensource-5.0.2-x86_64-offline.run
 chmod +x qt-linux-opensource-5.0.2-x86_64-offline.run
-./qt-linux-opensource-5.0.2-x86_64-offline.run</code></pre> *Note*: if error “qmake: could not exec '/usr/lib/x86_64-linux-gnu/qt4/bin/qmake': No such file or directory” execute in Terminal:<pre><code>sudo apt-get install qt5-default</code></pre>For *CentOs7*:<pre><code>yum install qt5-qtbase-devel</code></pre>• *MesaGL headers and libraries*
+./qt-linux-opensource-5.0.2-x86_64-offline.run</code></pre> *Note*: if error “qmake: could not exec '/usr/lib/x86_64-linux-gnu/qt4/bin/qmake': No such file or directory” execute in Terminal:<pre><code>sudo apt-get install qt5-default</code></pre>For *CentOs7*:<pre><code>yum install qt5-qtbase-devel</code></pre> or using the "How to Install Qt 5 and Qwt on CentOS 6":https://wiki.qt.io/How_to_Install_Qt_5_and_Qwt_on_CentOS_6• *MesaGL headers and libraries*
 For *Ubuntu*:<pre><code>sudo apt-get install mesa-common-dev
 sudo apt-get install libglu1-mesa-dev -y</code></pre>For *CentOs7*:<pre><code>sudo yum groupinstall "C Development Tools and Libraries"
 yum install mesa-libGL
@@ -37,7 +37,7 @@ cmake -DCMAKE_INSTALL_PREFIX=/PATH/TO/CLHEP/install /PATH/TO/CLHEP/source/2.3.3.
 make -j2
 make test
 make install</code></pre>Set environment variables in .bashrc
-<pre><code>export CLHEP_DIR=/PATH/TO/clhep/install/
+<pre><code>export CLHEP_DIR=/PATH/TO/CLHEP/install/
 export CLHEP_INCLUDE_DIR=${CLHEP_DIR}/include/
 export CLHEP_LIBRARY=${CLHEP_DIR}/lib/
 export LD_LIBRARY_PATH=${CLHEP_LIBRARY}:${LD_LIBRARY_PATH}
@@ -45,12 +45,14 @@ export PATH=$CLHEP_DIR/bin/:$PATH</code></pre>An alternative way for installatio
 # *Downloading Geant4 Software*
 Download geant4 from<pre><code>http://geant4.cern.ch/support/download.shtml </code></pre> or for our tutorial we use *geant4.10.01.p01*<pre><code>wget http://geant4.cern.ch/support/source/geant4.10.01.p01.tar.gz </code></pre>
 # *Building and Installing Geant4 on Linux*
-• Unpack the *Geant4* source package geant4.XX.XX.tar.gz to a location of your choice. For illustration only, this guide will assume it's been unpacked in a directory named */path/to*, so that the Geant4 source package sits in a subdirectory . (geant4.XX.XX means the latest Release of *Geant4*) */path/to/geant4.XX.XX*
-• Inside geant4.XX.XX folder, make the folders: *geant4-install* and *geant4-build*<pre><code>mkdir geant4-install geant4-build</code></pre>• In Terminal go to geant4-build folder and run Cmake<pre><code>cd geant4-build
-cmake -DCMAKE_INSTALL_PREFIX=/home/qamesh/Installations/Geant4/geant4-install -DGEANT4_INSTALL_DATADIR=/home/qamesh/Installations/Geant4/geant4-datafiles -DGEANT4_USE_QT=ON -DGEANT4_INSTALL_DATA=ON -DGEANT4_USE_RAYTRACER_X11=ON -DGEANT4_USE_GDML=ON -DGEANT4_USE_G3TOG4=ON -DGEANT4_USE_SYSTEM_CLHEP=ON -DCLHEP_INCLUDE_DIR=/home/qamesh/Installations/CLHEP/install/include -DCLHEP_LIBRARY=/home/qamesh/Installations/CLHEP/install/lib/libCLHEP.so -DGEANT4_INSTALL_EXAMPLES=ON -DGEANT4_USE_OPENGL_X11=ON -DGEANT4_BUILD_MULTITHREADED= ON -DGEANT4_USE_SYSTEM_EXPAT= OFF /home/qamesh/Installations/Geant4/geant4.10.01.p01_source
+• Create a master folder *Geant4* to include all the installation libraries
+<pre><code>mkdir Geant4
+Geant4_Install_Path="/home/qamesh/Installations/Geant4"
+CLHEP_Install_Path="/home/qamesh/Installations/CLHEP"</code></pre>*Note*: Don't forget to replace *qamesh* with your *user_name*!. check if everything is fine<pre><code>echo $Geant4_Install_Path
+$CLHEP_Install_Path</code></pre>• Inside *Geant4* folder, make the folders: *geant4-source*, *geant4-work*, *geant4-install* and *geant4-build*<pre><code>mkdir geant4-source geant4-install geant4-build geant4-work</code></pre>• Unpack the *Geant4* source package geant4.XX.XX.tar.gz to a location *geant4-source*. For illustration only, this guide will assume it's been unpacked in a directory named */path/to*, so that the Geant4 source package sits in a subdirectory (geant4.XX.XX means the latest Release of *Geant4*) */path/to/geant4-source/geant4.XX.XX*• In Terminal go to geant4-build folder and run Cmake<pre><code>cd geant4-build
+cmake -DCMAKE_INSTALL_PREFIX=$Geant4_Install_Path/geant4-install - DGEANT4_INSTALL_DATADIR=$Geant4_Install_Path/geant4-datafiles -DGEANT4_USE_QT=ON -DGEANT4_INSTALL_DATA=ON -DGEANT4_USE_RAYTRACER_X11=ON -DGEANT4_INSTALL_EXAMPLES=ON -DGEANT4_USE_OPENGL_X11=ON -DGEANT4_BUILD_MULTITHREADED= ON -DGEANT4_USE_GDML=ON -DGEANT4_USE_G3TOG4=ON -DGEANT4_USE_SYSTEM_CLHEP=ON -DCLHEP_INCLUDE_DIR=$CLHEP_Install_Path/install/include -DCLHEP_LIBRARY=$CLHEP_Install_Path/install/lib/libCLHEP.so -DGEANT4_USE_SYSTEM_EXPAT= OFF $Geant4_Install_Path/geant4-source/geant4.XX.XX/
 make -j
-make install</code></pre>If there is no *OpenGl* or *Qt drivers* in your system this might trigger an error either install them or replace *ON* by *OFF* and re-execute.
-*Note*: Don't forget to replace *qamesh* with your *user_name*!.
+make install</code></pre>If there is no *OpenGl* or *Qt drivers* in your system this might trigger an error either install them or replace *ON* by *OFF* and re-execute.*Note*: Don't forget to replace *qamesh* with your *user_name*!.
 # *Set environment variables*
 If all went well, add this to your ~/.bashrc<pre><code>if [ -f /yourpath/g4install/bin/geant4.sh ]; then
 . /yourpatht/g4install/bin/geant4.sh
