@@ -1,6 +1,28 @@
 h1. Git Commands
-# *Clone a project from github*
-<pre><code>git clone master https://github.com/ahmedqamesh/MyWorkSpace.git </code></pre>
+# *Start a new git directory*<pre><code>mkdir git
+sudo apt-get install git</code></pre>
+
+# *create A new git repository*
+## *in your Terminal*
+Create a directory to contain the project.
+### Go into the new directory and type<code>git init</code>
+### Write some code inside.
+### Type <code>git add</code> to add the files.
+### Then Type <code>git commit</code>.
+
+## Create a remote, empty folder/repository on your Github.
+### At the top right of any Github "Github":https://github.com/
+page, you should see a '+' icon. Click that, then select *"New Repository":https://github.com/new*. 
+### Give your repository a name--ideally the same name as your local project. If I'm building a travel application, its folder will be called *'travel-app'* on my computer, and *'travel-app'* will be the Github repository name as well.
+### Click 'Create Repository'. The next screen you see will be important, so don't close it.
+### Connect your local project folder to your empty folder/repository on Github.
+The screen you should be seeing now on Github is titled *'Quick setup — if you’ve done this kind of thing before'*.
+### Copy the link in the input right beneath the title, it should look something like this: https://github.com/ahmedqamesh/travel-app.git This is the web address that your local folder will use to push its contents to the remote folder on Github.
+###  *Clone a project from github*
+<pre><code>git clone master https://github.com/ahmedqamesh/travel-app.git </code></pre>
+
+
+
 #  *Commit updates to your project*
 From *Terminal*<pre><code>git status # to see the changes
 git add -a # will add all the changes
@@ -9,17 +31,15 @@ git push # push to the origin</code></pre>
 From *Eclipse*
 ## Git staging >> Commit message.
 ## Team >> push to upstram.
+
 # *Copy a remote project into your own rep*
 ## clone the project into your local machine
 <pre><code>git clone master https://github.com/ahmedqamesh/MyWorkSpace.git </code></pre>
 ## Remove a remote repository dependancy<pre><code>git remote rm origin</code></pre>
-## Create a remote, empty folder/repository on your Github.
-### At the top right of any Github page, you should see a '+' icon. Click that, then select *New Repository*.
-### Give your repository a name--ideally the same name as your local project. If I'm building a travel application, its folder will be called 'travel-app' on my computer, and 'travel-app' will be the Github repository name as well.
-### Click 'Create Repository'. The next screen you see will be important, so don't close it.
-### Connect your local project folder to your empty folder/repository on Github.
-The screen you should be seeing now on Github is titled 'Quick setup — if you’ve done this kind of thing before'.
-### Copy the link in the input right beneath the title, it should look something like this: https://github.com/mindplace/test-repo.git This is the web address that your local folder will use to push its contents to the remote folder on Github.
+
+
+
+
 ### Go back to your project in the terminal/command line.
 ## In your terminal/command line, type <pre><code>git remote add origin [copied web address]</code></pre>*Example*: git remote add origin https://github.com/mindplace/test-repo.git
 ## Push your branch to Github: <pre><code>git push origin master</code></pre>
