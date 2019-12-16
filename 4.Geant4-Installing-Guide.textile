@@ -46,8 +46,8 @@ export PATH=$CLHEP_DIR/bin/:$PATH</code></pre>An alternative way for installatio
 Download geant4 from<pre><code>http://geant4.cern.ch/support/download.shtml </code></pre> or for our tutorial we use *geant4.10.01.p01*<pre><code>wget http://geant4.cern.ch/support/source/geant4.10.01.p01.tar.gz </code></pre>
 # *Building and Installing Geant4 on Linux*
 • Create a master folder *Geant4* to include all the installation libraries
-<pre><code>mkdir Geant4
-Geant4_Install_Path="/home/qamesh/Installations/Geant4"
+<pre><code>mkdir Geant4</code></pre>
+• Set directory variables (*Geant4_Install_Path* and *CLHEP_Install_Path*)in bash<pre><code>Geant4_Install_Path="/home/qamesh/Installations/Geant4"
 CLHEP_Install_Path="/home/qamesh/Installations/CLHEP"</code></pre>*Note*: Don't forget to replace *qamesh* with your *user_name*!. check if everything is fine<pre><code>echo $Geant4_Install_Path
 $CLHEP_Install_Path</code></pre>• Inside *Geant4* folder, make the folders: *geant4-source*, *geant4-work*, *geant4-install* and *geant4-build*<pre><code>mkdir geant4-source geant4-install geant4-build geant4-work</code></pre>• Unpack the *Geant4* source package geant4.XX.XX.tar.gz to a location *geant4-source*. For illustration only, this guide will assume it's been unpacked in a directory named */path/to*, so that the Geant4 source package sits in a subdirectory (geant4.XX.XX means the latest Release of *Geant4*) */path/to/geant4-source/geant4.XX.XX*• In Terminal go to geant4-build folder and run Cmake<pre><code>cd geant4-build
 cmake -DCMAKE_INSTALL_PREFIX=$Geant4_Install_Path/geant4-install - DGEANT4_INSTALL_DATADIR=$Geant4_Install_Path/geant4-datafiles -DGEANT4_USE_QT=ON -DGEANT4_INSTALL_DATA=ON -DGEANT4_USE_RAYTRACER_X11=ON -DGEANT4_INSTALL_EXAMPLES=ON -DGEANT4_USE_OPENGL_X11=ON -DGEANT4_BUILD_MULTITHREADED= ON -DGEANT4_USE_GDML=ON -DGEANT4_USE_G3TOG4=ON -DGEANT4_USE_SYSTEM_CLHEP=ON -DCLHEP_INCLUDE_DIR=$CLHEP_Install_Path/install/include -DCLHEP_LIBRARY=$CLHEP_Install_Path/install/lib/libCLHEP.so -DGEANT4_USE_SYSTEM_EXPAT= OFF $Geant4_Install_Path/geant4-source/geant4.XX.XX/
