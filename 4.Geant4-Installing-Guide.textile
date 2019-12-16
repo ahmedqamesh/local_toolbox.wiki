@@ -79,8 +79,7 @@ This should open the following window <p align="center"><img src="https://github
 • To *activate* additional options, simply rerun CMake in
 the build directory, passing it the extra options:
 You may also directly include the options since the beginning:<pre><code>cmake -DCMAKE_INSTALL_PREFIX=/path/to/geantX.XX.XX-install -DGEANT4_INSTALL_DATA=ON
--DGEANT4_USE_OPENGL_X11=ON -DGEANT4_USE_QT=ON /path/to/geantX.XX.XX</code></pre>
-•  To *deactivate* a previously selected option:<pre><code>cd /path/to/geantX.XX.XX-build
+-DGEANT4_USE_OPENGL_X11=ON -DGEANT4_USE_QT=ON /path/to/geantX.XX.XX</code></pre>•  To *deactivate* a previously selected option:<pre><code>cd /path/to/geantX.XX.XX-build
 cmake -DGEANT4_INSTALL_DATA=ON</code></pre>
 # *Attenuation Data*:
 http://henke.lbl.gov/optical_constants/ 
