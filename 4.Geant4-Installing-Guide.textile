@@ -60,23 +60,21 @@ cmake -DCMAKE_INSTALL_PREFIX=$Geant4_Install_Path/geant4-install - DGEANT4_INSTA
 make -j
 make install</code></pre>If there is no *OpenGl* or *Qt drivers* in your system this might trigger an error either install them or replace *ON* by *OFF* and re-execute.*Note*: Don't forget to replace *qamesh* with your *user_name*!.
 # *Set environment variables*
-If all went well, add this to your ~/.bashrc<pre><code>if [ -f /yourpath/g4install/bin/geant4.sh ]; then
-. /yourpatht/g4install/bin/geant4.sh
+If all went well, add this to your ~/.bashrc<pre><code>if [ -f /Path/TO/geant4-install/bin/geant4.sh ]; then
+. /Path/TO/geant4-install/bin/geant4.sh
 fi</code></pre>or you can simply cop/Paste the path to geant4.sh file<pre><code>source $Geant4_Install_Path/geant4-install/bin/geant4.sh</code></pre>
-# *Using Geat4*
-## *Running an example*
+# *Running a Geat4 example*
 To test that your version of Geant4 has been successfully installed we will build and run the basic>B1 example included with the Geant4 install.
-### Create the directory *B1-build* in $Geant4_Install_Path/geant4-work 
-### Go to the directory *B1-build* <pre><code>cd B1-build</code></pre>
-### To build your project type the following command in the terminal<pre><code>cmake
-/home/your_name/Desktop/Geant4-install/share/Geant4.10.0.1/examples/basic/B1</code></pre>
-### Now type the command<pre><code>make</code></pre>
-### Finally, to open your simulation type the command<pre><code>./exampleB1 </code></pre>
-This should open the following window <p align="center"><img src="https://github.com/ahmedqamesh/OPCUA/blob/master/images/Geant4-B1example.png" width="500" title=""></p>To run the simulation type the following commands into the terminal:
-<pre><code>Idle> /control/verbose 2
-Idle> /tracking/verbose 1
-Idle> /run/beamOn 10 </code></pre>
-## *Activate/Deactivate options in Geant4*
+## Create the directory *B1-build* in $Geant4_Install_Path/geant4-work 
+## Go to the directory *B1-build* <pre><code>cd B1-build</code></pre>
+## To build your project type the following command in the terminal<pre><code>cmake $Geant4_Install_Path/Geant4-install/share/geant4.XX.XX/examples/basic/B1
+make</code></pre>*Note:* don't forget to replace *geant4.XX.XX* with the actual name of your directory which in this wiki is *geant4.10.4.3*.
+## Finally, to open your simulation type the command<pre><code>./exampleB1 </code></pre>
+This should open the following window <p align="center"><img src="https://github.com/ahmedqamesh/OPCUA/blob/master/images/Geant4-B1example.png" width="600" title=""></p>To run the simulation type the following commands into the terminal:
+<pre><code>/control/verbose 2
+/tracking/verbose 1
+/run/beamOn 10 </code></pre>
+# *Activate/Deactivate options in Geant4*
 • To *activate* additional options, simply rerun CMake in
 the build directory, passing it the extra options:
 You may also directly include the options since the beginning:<pre><code>cmake -DCMAKE_INSTALL_PREFIX=/path/to/geant4.10.02-install -DGEANT4_INSTALL_DATA=ON
