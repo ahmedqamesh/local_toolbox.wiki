@@ -83,15 +83,13 @@ the build directory, passing it the extra options:
 You may also directly include the options since the beginning:<pre><code>cmake -DCMAKE_INSTALL_PREFIX=/path/to/geantX.XX.XX-install -DGEANT4_INSTALL_DATA=ON
 -DGEANT4_USE_OPENGL_X11=ON -DGEANT4_USE_QT=ON /path/to/geantX.XX.XX</code></pre>•  To *deactivate* a previously selected option:<pre><code>cd /path/to/geantX.XX.XX-build
 cmake -DGEANT4_INSTALL_DATA=ON</code></pre>
-
 # *Common errors during compilation*
 miniconda libraries conflicts with Cmake and gives sometimes undefined reference to other libraries. The error looks as follow<pre><code>/usr/lib/gcc/x86_64-redhat-linux/4.8.5/../../../../lib64/libSM.so: undefined reference to `uuid_generate@UUID_1.0'
 /home/dcs/miniconda3/lib/libQt5Widgets.so.5.9.7: undefined reference to `operator delete[](void*, unsigned long)@CXXABI_1.3.9'
 /home/dcs/miniconda3/lib/libQt5Core.so.5.9.7: undefined reference to `__cxa_throw_bad_array_new_length@CXXABI_1.3.8'
 /usr/lib/gcc/x86_64-redhat-linux/4.8.5/../../../../lib64/libSM.so: undefined reference to `uuid_unparse_lower@UUID_1.0'
 /home/dcs/miniconda3/lib/libQt5OpenGL.so.5.9.7: undefined reference to `operator delete(void*, unsigned long)@CXXABI_1.3.9'</code></pre> Solving this issue requires removing the dependence of Cmake on Qt5 library offered by miniconda3. 
-Go to the terminal and type<pre><code>conda remove --force qt</code></pre>this will remove qt package without removing packages that depend on it. 
-# *Attenuation Data*:
+Go to the terminal and type<pre><code>conda remove --force qt</code></pre>this will remove qt package without removing packages that depend on it. # *Attenuation Data*:
 http://henke.lbl.gov/optical_constants/ 
 ## mass absorption coeff Low range:
 http://physics.nist.gov/PhysRefData/XrayMassCoef/tab3.html
