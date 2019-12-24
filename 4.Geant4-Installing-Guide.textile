@@ -5,7 +5,8 @@ tar xf cmake-3.16.1.tar.gz
 cd cmake-3.16.1
 ./configure   #./bootstrap
 make
-sudo make install</code></pre> In *Linux*:<pre><code>vi ~/.bashrc</code></pre>In *macOs*:<pre><code>vi ~/.bash_profile</code></pre>copy the following<pre><code>PATH=/usr/local/bin:$PATH:$HOME/bin</code></pre>check the version using<pre><code>cmake --version</code></pre> Another alternative is to use cmakev3.15.2 using <pre><code>wget https://github.com/Kitware/CMake/releases/download/v3.15.2/cmake-3.15.2.tar.gz</code></pre>• *Qt User Interface and Visualization*. 
+sudo make install</code></pre> In *Linux*:<code>vi ~/.bashrc</code> or in *macOs*:<code>vi ~/.bash_profile</code>
+copy the following<pre><code>PATH=/usr/local/bin:$PATH:$HOME/bin</code></pre>check the version using<pre><code>cmake --version</code></pre> Another alternative is to use cmakev3.15.2 using <pre><code>wget https://github.com/Kitware/CMake/releases/download/v3.15.2/cmake-3.15.2.tar.gz</code></pre>• *Qt User Interface and Visualization*. 
 ### A direct way to install qt5  is as follow:
 For *Ubuntu*:<pre><code>sudo apt-get install qt5-default</code></pre>For *CentOs7*:<pre><code>yum install qt5-qtbase-devel</code></pre>*Note*: From cmake point, we have to deal with two Qt versions and some Geant4 versions are not ready yet to work with Qt5 for Visualization (Requires: Qt4). The version mentioned in this wiki (*geant4.10.4.3*) will not cause this problem ! ;).
 ### Another alternative is as follow:
