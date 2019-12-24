@@ -16,27 +16,26 @@ sudo apt-get install t1-xfree86-nonfree ttf-xfree86-nonfree ttf-xfree86-nonfree-
 To install ROOT you will need to go to the Root website "Root Website":https://root.cern.ch/content/release-61804
 or The entire ROOT source can be obtained from our public Git repository: 
 <pre><code>git clone http://github.com/root-project/root.git</code></pre>
-# *Choosing a Version*
+# *Installing and Building the libaries*
 In *Ubuntu*:
-The ROOT developers follow the principle of “release early and release often”. The recent version in the time of this Twiki is *v6-18-04* which can be simply checked using
+The ROOT developers follow the principle of “release early and release often”.
+## *Choosing a Version*
+The recent version in the time of this Twiki is *v6-18-04* which can be simply checked using
 <pre><code>cd root
 git checkout -b v6-18-04 v6-18-04</code></pre>*Note*: you can download the tar file containing all the source files from the ROOT website then unpack the source tar file, this creates directory *root*:<pre><code>tar zxvf root_v5.30.xx.source.tar.gz</code></pre>
-In *macOS*: 
-ROOT is also available from Homebrew (package root) and MacPorts (package root6). For example, you can install it from Homebrew on macOS 10.11-10.13 as follows:
-## Install Homebrew (skip if you have already done that before):<pre><code>/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)" </code></pre>
-## Follow the text prompts to complete the installation.
-With Homebrew set up, installing ROOT and Python 3 is now very easy:<pre><code>brew install root</code></pre>
-# *Installing and Building the Source from a Compressed File*
-In *Ubuntu*: to install the ROOT source 
 ## Make a directory for building 
 <pre><code>mkdir build
 cd build</code></pre>
 ## inside your *build* directory, Run cmake and make
 <pre><code>cmake -Dpython=ON -Droofit=ON ../root
 make -j8
-sudo make install
-</code></pre>
-In *macOS*: Skip the previous steps.
+sudo make install</code></pre>
+In *macOS*: 
+ROOT is also available from Homebrew (package root) and MacPorts (package root6). For example, you can install it from Homebrew on macOS 10.11-10.13 as follows: 
+## Install Homebrew (skip if you have already done that before):<pre><code>/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)" </code></pre>
+## Follow the text prompts to complete the installation.
+With Homebrew set up, installing ROOT and Python 3 is now very easy:<pre><code>brew install root</code></pre>
+
 # To run *root*
 <pre><code>source bin/thisroot.sh</code></pre>Then simply write in the terminal<pre><code>root</code></pre>Now you should be able to run the interactive ROOT session with command root in this terminal, but if you open a new terminal you’ll notice you won’t be able to run ROOT. To solve this we’ll have to either source ROOT in every new terminal, or have the computer automatically source ROOT when you open a new terminal. To do this you need to edit your bashrc file, on *linux* you can use <code>nano ~/.bashrc</code> and on *OS X* <code>nano ~/.bash_profile</code> and add to the end of the file:
 <pre><code># Root Libraries
