@@ -44,7 +44,7 @@ go to your *build* directory<pre><code>cd build
 cmake -DCMAKE_INSTALL_PREFIX=/PATH/TO/CLHEP/install /PATH/TO/CLHEP/source/2.3.3.2
 make -j2
 make test
-make install</code></pre>Set environment variables in .bashrc
+make install</code></pre>Set environment variables,  In *Linux*:<code>vi ~/.bashrc</code> or in *macOs*:<code>vi ~/.bash_profile</code>
 <pre><code>export CLHEP_DIR=/PATH/TO/CLHEP/install/
 export CLHEP_INCLUDE_DIR=${CLHEP_DIR}/include/
 export CLHEP_LIBRARY=${CLHEP_DIR}/lib/
