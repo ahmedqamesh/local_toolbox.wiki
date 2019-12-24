@@ -14,13 +14,13 @@ First: To download Qt  go to the page "Get Qt":http://qt-project.org/downloads
 Second: In the Terminal<pre><code>wget http://download.qt.io/official_releases/qt/5.0/5.0.2/qt-linux-opensource-5.0.2-x86_64-offline.run
 chmod +x qt-linux-opensource-5.0.2-x86_64-offline.run
 ./qt-linux-opensource-5.0.2-x86_64-offline.run</code></pre>or using the "How to Install Qt 5 and Qwt on CentOS 6":https://wiki.qt.io/How_to_Install_Qt_5_and_Qwt_on_CentOS_6
-
 • *MesaGL headers and libraries*
 For *Ubuntu*:<pre><code>sudo apt-get install mesa-common-dev
 sudo apt-get install libglu1-mesa-dev -y</code></pre>For *CentOs7*:<pre><code>sudo yum groupinstall "C Development Tools and Libraries"
 yum install mesa-libGL
 sudo yum install mesa-libGL-devel</code></pre>• *X11 Xmu library*
-For *Ubuntu*:<pre><code>sudo apt-get install libxaw7-dev libxaw7</code></pre>For *CentOs7*:<pre><code>yum install libXmu-devel</code></pre>• *Motif User Interface and Visualization*
+For *Ubuntu*:<pre><code>sudo apt-get install libxaw7-dev libxaw7</code></pre>For *CentOs7*:<pre><code>yum install libXmu-devel</code></pre>For *macOs*:The X11 server and client libraries for macOS are available from the "XQuartz project":https://www.xquartz.org/ at  www.xquartz.org . Always download the latest version.
+• *Motif User Interface and Visualization*
 For *CentOs7*:<pre><code>yum install motif</code></pre>• *OpenGL headers and libraries*
 For *CentOs7*:<pre><code>yum install freeglut-devel
 yum install perl-OpenGL</code></pre>• *expat-devel - Libraries and header*
