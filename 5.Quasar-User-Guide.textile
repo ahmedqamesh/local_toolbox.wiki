@@ -19,4 +19,5 @@ Finally, let's build the server:
 <pre><code>cd ~/tmp/opcua-server/build/bin
 ./OpcUaServer</code></pre>
 # *Connect with UaExpert*
-
+<pre><code>cd  build/bin
+./OpcUaServer</code></pre>
