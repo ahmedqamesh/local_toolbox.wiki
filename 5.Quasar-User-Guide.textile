@@ -1,0 +1,22 @@
+# *Preparing the environment*
+Make sure all dependencies are installed See "Quick opcua server generation framework":https://htmlpreview.github.io/?https://github.com/quasar-team/quasar/blob/master/Documentation/quasar.html
+# *Cloning quasar from github*
+<pre><code>git clone git@github.com:quasar-team/quasar.git -b v1.3.11 --recursive</code></pre>
+# *Create a quasar project*
+<pre><code>cd quasar
+./quasar.py create_project ~/tmp/opcua-server</code></pre>Now, make initial commit of this project:
+<pre><code>cd ~/tmp/opcua-server
+git init .
+git add *
+git commit -a -m 'initial commit'</code></pre>
+# *Configure the build and build it*
+Here, let's use only 100% free and open-source components for OPC-UA: the open62541 library and its 'adapter' library called open62541-compat:<pre><code>./quasar.py enable_module open62541-compat v1.2.0</code></pre>And we need to use a file called 'build config', for open62541:
+<pre><code>cp ~/tmp/quasar/open62541_config.cmake .
+./quasar.py set_build_config ./open62541_config.cmake
+Finally, let's build the server:
+./quasar.py build</code></pre>
+# *Run the server*
+<pre><code>cd ~/tmp/opcua-server/build/bin
+./OpcUaServer</code></pre>
+# *Connect with UaExpert*
+
