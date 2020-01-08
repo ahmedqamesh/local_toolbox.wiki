@@ -4,7 +4,7 @@ Make sure all dependencies are installed See "Quick opcua server generation fram
 <pre><code>git clone git@github.com:quasar-team/quasar.git -b v1.3.11 --recursive</code></pre>
 # *Create a quasar project*
 <pre><code>cd quasar
-./quasar.py create_project ~/tmp/opcua-server</code></pre>Now, make initial commit of this project:
+./quasar.py create_project ~/tmp/opcua-server</code></pre>Now, create git repo , make initial commit of this project:
 <pre><code>cd ~/tmp/opcua-server
 git init .
 git add *
