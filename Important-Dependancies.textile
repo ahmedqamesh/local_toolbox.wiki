@@ -7,3 +7,13 @@ For installation
 Follow the Instruction in the Link "VirtualBox on CentOS 7":https://www.itzgeek.com/how-tos/linux/centos-how-tos/install-virtualbox-4-3-on-centos-7-rhel-7.html.
 ## *kafe*
 kafe is a data fitting framework designed for use in undergraduate physics lab courses. It provides a basic Python toolkit for fitting models to data as well as visualisation of the data and the model function.<pre><code>pip install kafe</code></pre>
+
+# *XML files*
+## The directory that contains the DotML Schema and the XSLT stylesheets (the directory of ""dotml2dot.xsl":http://www.martin-loetzsch.de/DOTML/dotml2dot.xsl") <pre><code>export DOTML_DIR="/home/dcs/Downloads/dotml-1.4"</code></pre>
+##  The path to a XSLT processor (a parameterized call of a XSLT processor of your choice. )<pre><code>export XSLT="xsltproc"</code></pre>
+## The input as a variable for the input XML file  <pre><code>export INPUT="/home/dcs/Downloads/dotml-1.4/controllerdesign.xml"
+export  SOURCE_XML_FILE="/home/dcs/Downloads/dotml-1.4/controllerdesign.xml" </code></pre>
+## How to invoke the XSLT processor. "(XSL)" is a placeholder for the stylesheet, "(INPUT)" for the input file.<pre><code>export DOTML_XSLT="$XSLT (XSL) (INPUT)"</code></pre>
+## The output directory
+<pre><code>export OUTPUT_DIR="/home/dcs/Downloads/dotml-1.4/controllerdesign"</code></pre>
+## Usage<pre><code>bash generate-svg-graphics.bash $SOURCE_XML_FILE $OUTPUT_DIR</code></pre>
