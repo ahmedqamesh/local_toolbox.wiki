@@ -10,11 +10,11 @@ git init .
 git add *
 git commit -a -m 'initial commit'</code></pre>
 # *Configure the build and build it*
-Here, let's use only 100% free and open-source components for OPC-UA: the open62541 library and its 'adapter' library called open62541-compat:<pre><code>./quasar.py enable_module open62541-compat v1.2.0</code></pre>And we need to use a file called 'build config', for open62541:
+We will use an open-source components for OPC-UA: the "open62541":https://open62541.org/doc/open62541-0.3.pdf library and its 'adapter' library called "open62541-compat":https://github.com/quasar-team/open62541-compat:<pre><code>./quasar.py enable_module open62541-compat v1.2.0</code></pre>And we need to use a file called 'build config', for open62541:
 <pre><code>cp ~/tmp/quasar/open62541_config.cmake .
+git add open62541_config.cmake
 ./quasar.py set_build_config ./open62541_config.cmake
-Finally, let's build the server:
-./quasar.py build</code></pre>
+./quasar.py enable_module open62541-compat</code></pre>Lets commit the changes till now<pre><code>git commit -a -m "adding Open62541 backend"</code></pre> Finally, let's build the server:<pre><code>./quasar.py build</code></pre>
 # *Run the server*
 <pre><code>cd ~/tmp/opcua-server/build/bin
 ./OpcUaServer</code></pre>
