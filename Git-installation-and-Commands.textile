@@ -15,7 +15,6 @@ The screen you should be seeing now on Github is titled *'Quick setup — if you
 ## In your terminal/command line, type <pre><code>git remote add origin [copied web address]</code></pre>*Example*: git remote add origin https://github.com/ahmedqamesh/travel-app.git
 ## Push your branch to Github: <pre><code>git push origin master</code></pre>
 ## Go back to the folder/repository screen on Github that you just left, and refresh it. The title 'Quick setup — if you’ve done this kind of thing before' should disappear, and you should see your files there.
-
 #  *Commit updates to your project*
 write any code inside your Repo.
 From *Terminal*<pre><code>git status # to see the changes
@@ -29,11 +28,6 @@ git push # push to the origin</code></pre>From *Eclipse*
 ## clone the project into your local machine
 <pre><code>git clone master https://github.com/ahmedqamesh/MyWorkSpace.git </code></pre>
 ## Remove a remote repository dependancy<pre><code>git remote rm origin</code></pre>
-
-
-
-
-
 # *Permanently authenticating with Git repositories*
 Run following command to enable credential caching:
 <pre><code>git config credential.helper store
