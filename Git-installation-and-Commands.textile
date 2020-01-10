@@ -41,30 +41,10 @@ git push
 Username for 'https://github.com': <USERNAME>
 Password for 'https://USERNAME@github.com': <PASSWORD>
 </code></pre>
-
-
 ==============================================
-
-cd bdaq53
-git status
-git lfs install
-git lfs pull
-git checkout tdc
-git lfs install
-git lfs pull
-python setup.py develop
-
-Pull updates to your project  from the main one
-git checkout development	# (or tdc, tot) it depends on what you are looking for
-git status
-git fetch --all  
-git pull  # Get pull update your branch which is tot_calibration
-git reset --hard origin/development
-git log
-
 Commit your project**
 git stash    # set local changes to currently remote branch
- git pull 
+git pull 
 git status
 git reset --hard origin/development # in case of divergence in git status
 (git stash apply  #to Save local changes)
@@ -75,7 +55,6 @@ git push -u origin tdc
 
 Problem 1:If it is the last commit this is very straight forward. Simply run:
 git reset HEAD
-
 # Rebase 
 cd git/bdaq53/
 git status
