@@ -67,7 +67,8 @@ To install a new package<pre>pip install -U &#45;&#45;no-deps [package name]</pr
 ## *Installing Python Packages*
 <pre>pip install lxml kafe seaborn coloredlogs progressbar-latest pyvisa pyvisa-py git+https://github.com/pyqtgraph/pyqtgraph.git@pyqtgraph-0.10.0</pre><pre>conda install python=3.7 bitarray contextlib2 cython ipython matplotlib mock nose numba numpy pyqt pyserial pytables pyyaml pyzmq qtpy scipy</pre>On *Windows* additionally run:<pre>conda install pywin32</pre><pre><code>conda install -c bioconda aenum
 conda install -c bioconda/label/cf201901 aenum</code></pre>
-## Install the PyDev plugin by clicking on Help → Install New Software . Press add and fill the form (name = PyDev, location = http://pydev.org/updates):
+## *Installing PyDev plugin* 
+Click on Help → Install New Software . Press add and fill the form (name = PyDev, location = http://pydev.org/updates):
 &nbsp;
 !{width:400px}https://github.com/ahmedqamesh/MyWorkSpace/blob/master/images/PyDev.jpg!
 &nbsp;Select PyDev and install (accept license agreement and trust the certificate).
@@ -80,11 +81,11 @@ conda install -c bioconda/label/cf201901 aenum</code></pre>
 !{width:400px}https://github.com/ahmedqamesh/MyWorkSpace/blob/master/images/AnacondaSetup1.png!
 &nbsp;
 Select the Python executable in <code>/home/miniconda/bin/</code> on *Linux* or <code>c:\Miniconda\</code> on *Windows* (optionally use the Miniconda/env// folder if you are using Miniconda environments) and press the OK button.
-## Installing Packages for USB support (libusb, PyUsb and pySiLibUsb)
+##* Installing Packages for USB support (libusb, PyUsb and pySiLibUsb)*
 The installation process is described in the "pySiLibUSB wiki":https://github.com/SiLab-Bonn/pySiLibUSB/wiki.
 *Linux*: If you run a Linux based operating system, a udev rule has to be provided to change device permission. Please read the pySiLibUSB wiki carefully.
 *Note:* Only required for USBpix2. Other supported readout hardware uses "SiTCP":https://sitcp.bbtech.co.jp.
-## Installing Notepad-Plus-Plus (WINE)
+## *Installing Notepad++ (WINE)*
 Notepad++ can help by colour-coding an XML file’s content for easier readability, and with the numerous features of its XML Tools plugin. Follow the following Link "Notepad-Plus-Plus (WINE)":https://snapcraft.io/install/notepad-plus-plus/centos for installation on *CentOs 7*
-## Installing Jupyter Notebook
+## *Installing Jupyter Notebook*
 Since you have already installed Anaconda, you can simply run the notebook:<pre><code>jupyter notebook</code></pre>If you are runing jupyter in the background like me:<pre><code>jupyter notebook &> /dev/null &</code></pre>Then to exit jupyter completely, instead of Ctl-C, make an alias command:<pre><code>echo 'alias quitjupyter="kill $(pgrep jupyter)"' >> ~/.bashrc</code></pre>Restart your terminal. Kill all jupyter instances:<pre><code>quitjupyter</code></pre>
