@@ -9,7 +9,8 @@ Download and install Miniconda by following this link:"Continuum Miniconda":http
 ### Open a new powershell , run the following command once to initialize conda.<pre><code>conda init</code></pre>
 ## On *macOS* and *Linux*:
 Run the silent installation of Miniconda for macOS or Linux, specify the -b and -p arguments of the bash installer.<pre><code>bash miniconda.sh -b -p $HOME/Installation/miniconda</code></pre>If the directory<code>$HOME/Installation/miniconda</code>already exists, add the optional argument<code>-u</code>The other argument<code>-b</code> is to run Batch mode with no PATH modifications to <code>~/.bashrc</code>. While the argument<code>-p</code> is to define the installation prefix/path. 
-After you the installation is done, Open a console and type one by one:<pre>conda update conda</pre><pre>conda update &#45;&#45;all</pre>
+After you the installation is done, Open a console and type one by one:<pre><code>conda update conda
+conda update all</code></pre>
 # *Installing C++ Compiler*
 ## *Linux*: Install gcc via package manager
 *Ubuntu*:<pre><code>sudo apt-get install build-essential</code></pre>*CentOS7*<pre><code>yum install gcc gcc-c++ make</code></pre>
