@@ -4,10 +4,10 @@ Make an Installation Directory for all the installed packages.
 Miniconda Python is a Python distribution providing a simple to use package manager to install lots of Python packages for data analysis, plotting and I/O.
 Download and install Miniconda by following this link:"Continuum Miniconda":https://docs.conda.io/en/latest/miniconda.html
 *Note*: We strongly recommend installing a 64-bit operating system.
-## During installation on *Windows*:
+## On *Windows*:
 ### Make sure that the advanced option *"Add Anaconda to my PATH environment variable"* is already checked:<p align="center"><img src="https://github.com/ahmedqamesh/OPCUA/blob/master/images/Anacondainstallationwindows.png" width="400" title=""></p>
 ### Open a new powershell , run the following command once to initialize conda.<pre><code>conda init</code></pre>
-## During installation on *macOS*:
+## On *macOS* and *Linux*:
 Run the silent installation of Miniconda for macOS or Linux, specify the -b and -p arguments of the bash installer.<pre><code>bash miniconda.sh -b -p $HOME/Installation/miniconda</code></pre>
 if the directory<code>$HOME/Installation/miniconda</code>already exists, add the optional argument<code>-u</code>The other argument<code>-b</code> is to run Batch mode with no PATH modifications to <code>~/.bashrc</code>. While the argument<code>-p</code> is to define the installation prefix/path
 # *Installing C++ Compiler*
