@@ -4,14 +4,17 @@ Make an Installation Directory for all the installed packages.
 Miniconda Python is a Python distribution providing a simple to use package manager to install lots of Python packages for data analysis, plotting and I/O.
 Download and install Miniconda by following this link:"Continuum Miniconda":https://docs.conda.io/en/latest/miniconda.html
 *Note*: We strongly recommend installing a 64-bit operating system.
-*Note*: During installation on *Windows*:
+## During installation on *Windows*:
 ### Make sure that the advanced option *"Add Anaconda to my PATH environment variable"* is already checked:<p align="center"><img src="https://github.com/ahmedqamesh/OPCUA/blob/master/images/Anacondainstallationwindows.png" width="400" title=""></p>
 ### Open a new powershell , run the following command once to initialize conda.<pre><code>conda init</code></pre>
+## During installation on *macOS*:
+Run the silent installation of Miniconda for macOS or Linux, specify the -b and -p arguments of the bash installer.<pre><code>bash miniconda.sh -b -p $HOME/Installation/miniconda</code></pre>
+if the directory<code>$HOME/Installation/miniconda</code>already exists, add the optional argument<code>-u</code>The other argument<code>-b</code> is to run Batch mode with no PATH modifications to <code>~/.bashrc</code>. While the argument<code>-p</code> is to define the installation prefix/path
 # *Installing C++ Compiler*
 ## *Linux*: Install gcc via package manager
 *Ubuntu*:<pre><code>sudo apt-get install build-essential</code></pre>*CentOS7*<pre><code>yum install gcc gcc-c++ make</code></pre>
 ## *Windows*: Install "Microsoft Visual C++ Compiler for Python 2.7":https://www.microsoft.com/en-us/download/details.aspx?id=44266
-## *OS X*: Install Xcode from App Store and install Xcode Command Line Tools by running:<pre><code>xcode-select --install</code></pre>
+## *macOS*: Install Xcode from App Store and install Xcode Command Line Tools by running:<pre><code>xcode-select --install</code></pre>
 # *Installing Eclipse with PyDev*
 Eclipse is a state of the art Integrated Development Environment (IDE) for almost every important software programming language (JAVA, C++, Python, Fortran, Ruby, Mathematica). It has a plug in system to extend the development environment. PyDev is the Python IDE plugin for Eclipse.
 ## Eclipse needs a Java runtime environment (JRE) and will not start if this is not installed. 
