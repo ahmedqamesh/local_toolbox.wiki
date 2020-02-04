@@ -79,7 +79,7 @@ conda install -c bioconda/label/cf201901 aenum</code></pre>
 &nbsp;
 !{width:400px}https://github.com/ahmedqamesh/MyWorkSpace/blob/master/images/AnacondaSetup1.png!
 &nbsp;
-Select the Python executable in /home//miniconda/bin/ on Linux or c:\Miniconda\ on Windows (optionally use the Miniconda/env// folder if you are using Miniconda environments) and press the OK button. Everything is set up automatically.
+Select the Python executable in <code>/home/miniconda/bin/</code> on *Linux* or <code>c:\Miniconda\</code> on *Windows* (optionally use the Miniconda/env// folder if you are using Miniconda environments) and press the OK button.
 ## Installing Packages for USB support (libusb, PyUsb and pySiLibUsb)
 The installation process is described in the "pySiLibUSB wiki":https://github.com/SiLab-Bonn/pySiLibUSB/wiki.
 *Linux*: If you run a Linux based operating system, a udev rule has to be provided to change device permission. Please read the pySiLibUSB wiki carefully.
