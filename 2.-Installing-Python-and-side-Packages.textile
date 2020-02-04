@@ -9,7 +9,8 @@ Download and install Miniconda by following this link:"Continuum Miniconda":http
 ### Open a new powershell , run the following command once to initialize conda.<pre><code>conda init</code></pre>
 ## On *macOS* and *Linux*:
 Run the silent installation of Miniconda for macOS or Linux, specify the -b and -p arguments of the bash installer.<pre><code>bash miniconda.sh -b -p $HOME/Installation/miniconda</code></pre>
-if the directory<code>$HOME/Installation/miniconda</code>already exists, add the optional argument<code>-u</code>The other argument<code>-b</code> is to run Batch mode with no PATH modifications to <code>~/.bashrc</code>. While the argument<code>-p</code> is to define the installation prefix/path
+if the directory<code>$HOME/Installation/miniconda</code>already exists, add the optional argument<code>-u</code>The other argument<code>-b</code> is to run Batch mode with no PATH modifications to <code>~/.bashrc</code>. While the argument<code>-p</code> is to define the installation prefix/path. 
+After you the installation is done, Open a console and type one by one:<pre>conda update conda</pre><pre>conda update &#45;&#45;all</pre>
 # *Installing C++ Compiler*
 ## *Linux*: Install gcc via package manager
 *Ubuntu*:<pre><code>sudo apt-get install build-essential</code></pre>*CentOS7*<pre><code>yum install gcc gcc-c++ make</code></pre>
@@ -58,7 +59,6 @@ You should then have a launcher for Eclipse JEE Oxygen… open Dash or the activ
 Start *Eclipse using the command*<pre><code>eclipse</code></pre>
 ## Eclipse asks for a workspace path where the projects will be located on your hard drive. Standard settings are sufficient.
 # *Installing Required Packages*
-Open a console and type one by one:<pre>conda update conda</pre><pre>conda update &#45;&#45;all</pre>
 ## *Installing Pip Package*
 Once you’ve confirmed that Python is correctly installed, you can proceed with installing Pip.
 ### Download "get-pip.py":https://bootstrap.pypa.io/get-pip.py to a folder on your computer.
