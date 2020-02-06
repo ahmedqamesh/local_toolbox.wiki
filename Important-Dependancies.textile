@@ -17,7 +17,6 @@ export  SOURCE_XML_FILE="/home/dcs/Downloads/dotml-1.4/controllerdesign.xml" </c
 ## The output directory
 <pre><code>export OUTPUT_DIR="/home/dcs/Downloads/dotml-1.4/controllerdesign"</code></pre>
 ## Usage<pre><code>bash generate-svg-graphics.bash $SOURCE_XML_FILE $OUTPUT_DIR</code></pre>
-
 # *Install rxvt-unicode *
 rxvt-unicode is a fork of the well known terminal emulator rxvt.
 On *MacOs*<pre><code>brew install rxvt-unicode</code></pre>
