@@ -5,7 +5,6 @@ For installation
 <pre><code>pip install lmfit</code></pre>
 ## *kafe*
 kafe is a data fitting framework designed for use in undergraduate physics lab courses. It provides a basic Python toolkit for fitting models to data as well as visualisation of the data and the model function.<pre><code>pip install kafe</code></pre>
-
 # *VirtualBox on CentOS 7*
 Follow the Instruction in the Link "VirtualBox on CentOS 7":https://www.itzgeek.com/how-tos/linux/centos-how-tos/install-virtualbox-4-3-on-centos-7-rhel-7.html.
 
@@ -18,3 +17,7 @@ export  SOURCE_XML_FILE="/home/dcs/Downloads/dotml-1.4/controllerdesign.xml" </c
 ## The output directory
 <pre><code>export OUTPUT_DIR="/home/dcs/Downloads/dotml-1.4/controllerdesign"</code></pre>
 ## Usage<pre><code>bash generate-svg-graphics.bash $SOURCE_XML_FILE $OUTPUT_DIR</code></pre>
+
+# *Install rxvt-unicode *
+rxvt-unicode is a fork of the well known terminal emulator rxvt.
+On *MacOs*<pre><code>brew install rxvt-unicode</code></pre>
