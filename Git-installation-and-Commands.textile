@@ -23,11 +23,6 @@ git commit # to write your comment
 git push # push to the origin</code></pre>From *Eclipse*
 ## Git staging >> Commit message.
 ## Team >> push to upstram.
-
-# *Copy a remote project into your own rep*
-## clone the project into your local machine
-<pre><code>git clone master https://github.com/ahmedqamesh/MyWorkSpace.git </code></pre>
-## Remove a remote repository dependancy<pre><code>git remote rm origin</code></pre>
 # *Permanently authenticating with Git repositories*
 Run following command to enable credential caching:
 <pre><code>git config credential.helper store
@@ -35,19 +30,21 @@ git push
 Username for 'https://github.com': <USERNAME>
 Password for 'https://USERNAME@github.com': <PASSWORD>
 </code></pre>
-==============================================
-Commit your project**
-git stash    # set local changes to currently remote branch
-git pull 
-git status
-git reset --hard origin/development # in case of divergence in git status
-(git stash apply  #to Save local changes)
-git log
-git add -p bdaq53/yourfile 
-git commit		# To enter your commit message
-git push -u origin tdc
-
-Problem 1:If it is the last commit this is very straight forward. Simply run:
+======================================================================================================================
+*Problems:*
+# *Problem1: Force Overwriting local files with the remote files*
+## Use the <code>git fetch</code> to download the latest from remote without trying to merge or rebase anything<pre><code>git fetch --all</code></pre>
+## Use the <code>git reset</code> to reset the master branch to what you just fetched.
+For this you have two options:
+Either to reset to the master: <pre><code>git reset --hard origin/master</code></pre>
+OR to reset to some other branch:<code>git reset --hard origin/<branch_name></code>
+The<code>--hard option</code> changes all the files in your working tree to match the files in<code>origin/master</code>
+# *Copy a remote project into your own rep*
+## clone the project into your local machine
+<pre><code>git clone master https://github.com/ahmedqamesh/MyWorkSpace.git </code></pre>
+## Remove a remote repository dependancy<pre><code>git remote rm origin</code></pre>
+# *Problem 2: If it is the last commit this is very straight forward*.
+Simply run:
 git reset HEAD
 # Rebase 
 cd git/bdaq53/
