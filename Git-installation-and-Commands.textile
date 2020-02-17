@@ -36,12 +36,10 @@ Password for 'https://USERNAME@github.com': <PASSWORD>
 ## Use the <code>git reset</code> to reset the master branch to what you just fetched.
 For this you have two options:
 Either to reset to the master: <pre><code>git reset --hard origin/master</code></pre>OR to reset to some other branch:<code>git reset --hard origin/<branch_name></code>
-The<code>--hard option</code> changes all the files in your working tree to match the files in<code>origin/master</code>
-*Problem 2: Copy a remote project into your own rep*
+The<code>--hard option</code> changes all the files in your working tree to match the files in<code>origin/master</code>*Problem 2: Copy a remote project into your own rep*
 ## clone the project into your local machine
 <pre><code>git clone master https://github.com/ahmedqamesh/MyWorkSpace.git </code></pre>
-## Remove a remote repository dependancy<pre><code>git remote rm origin</code></pre>
-*Problem 3: If it is the last commit this is very straight forward*.
+## Remove a remote repository dependancy<pre><code>git remote rm origin</code></pre>*Problem 3: If it is the last commit this is very straight forward*.
 Simply run:
 git reset HEAD
 # Rebase 
