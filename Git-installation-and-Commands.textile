@@ -30,8 +30,7 @@ git push
 Username for 'https://github.com': <USERNAME>
 Password for 'https://USERNAME@github.com': <PASSWORD>
 </code></pre>
-======================================================================================================================
-*Problems:*
+# *Problems:*
 *Problem 1: Force Overwriting local files with the remote files*
 ## Use the <code>git fetch</code> to download the latest from remote without trying to merge or rebase anything<pre><code>git fetch --all</code></pre>
 ## Use the <code>git reset</code> to reset the master branch to what you just fetched.
