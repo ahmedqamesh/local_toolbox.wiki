@@ -32,13 +32,13 @@ Password for 'https://USERNAME@github.com': <PASSWORD>
 </code></pre>
 ======================================================================================================================
 *Problems:*
-# *Problem1: Force Overwriting local files with the remote files*
+*Problem 1: Force Overwriting local files with the remote files*
 ## Use the <code>git fetch</code> to download the latest from remote without trying to merge or rebase anything<pre><code>git fetch --all</code></pre>
 ## Use the <code>git reset</code> to reset the master branch to what you just fetched.
 For this you have two options:
 Either to reset to the master: <pre><code>git reset --hard origin/master</code></pre>OR to reset to some other branch:<code>git reset --hard origin/<branch_name></code>
 The<code>--hard option</code> changes all the files in your working tree to match the files in<code>origin/master</code>
-# *Copy a remote project into your own rep*
+# *Problem 2: Copy a remote project into your own rep*
 ## clone the project into your local machine
 <pre><code>git clone master https://github.com/ahmedqamesh/MyWorkSpace.git </code></pre>
 ## Remove a remote repository dependancy<pre><code>git remote rm origin</code></pre>
