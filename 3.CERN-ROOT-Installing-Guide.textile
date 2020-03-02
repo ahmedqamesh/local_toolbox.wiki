@@ -35,7 +35,6 @@ ROOT is also available from Homebrew (package root) and MacPorts (package root6)
 ## Install Homebrew (skip if you have already done that before):<pre><code>/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)" </code></pre>
 ## Follow the text prompts to complete the installation.
 With Homebrew set up, installing ROOT and Python 3 is now very easy:<pre><code>brew install root</code></pre>
-
 # To run *root*
 <pre><code>source bin/thisroot.sh</code></pre>Then simply write in the terminal<pre><code>root</code></pre>Now you should be able to run the interactive ROOT session with command root in this terminal, but if you open a new terminal you’ll notice you won’t be able to run ROOT. To solve this we’ll have to either source ROOT in every new terminal, or have the computer automatically source ROOT when you open a new terminal. To do this you need to edit your bashrc file, on *linux* you can use <code>nano ~/.bashrc</code> and on *OS X* <code>nano ~/.bash_profile</code> and add to the end of the file:
 <pre><code># Root Libraries
