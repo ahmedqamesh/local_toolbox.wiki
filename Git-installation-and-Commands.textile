@@ -30,6 +30,11 @@ git push
 Username for 'https://github.com': <USERNAME>
 Password for 'https://USERNAME@github.com': <PASSWORD>
 </code></pre>
+# *Create a New Branch*
+## you need at lease o have one commit in the master branch
+## Create a new branch named *new_branch*<pre><code>git checkout -b new_branch </code></pre>This command will create the branch for you from your current branch and it will switch you to that branch in a single command.
+## To list the branches on your repository.<pre><code>git branch</code></pre>
+## In the future, any commit will go automatically to the new_branch
 # *Problems:*
 
 *Problem 1: Force Overwriting local files with the remote files*
