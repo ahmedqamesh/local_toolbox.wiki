@@ -66,7 +66,7 @@ Once you’ve confirmed that Python is correctly installed, you can proceed with
 ### Run the following command:<pre><code>python get-pip.py</code></pre>Pip is now installed!
 To install a new package<pre>pip install -U &#45;&#45;no-deps [package name]</pre>
 ## *Installing Python Packages*
-<pre>pip install lxml kafe seaborn coloredlogs progressbar-latest pyvisa pyvisa-py git+https://github.com/pyqtgraph/pyqtgraph.git@pyqtgraph-0.10.0</pre><pre>conda install python=3.7 bitarray contextlib2 cython ipython matplotlib mock nose numba numpy pyqt pyserial pytables pyyaml pyzmq qtpy scipy</pre>On *Windows* additionally run:<pre>conda install pywin32</pre><pre><code>conda install -c bioconda aenum
+<pre>pip install lxml kafe seaborn aenum coloredlogs progressbar-latest pyvisa pyvisa-py git+https://github.com/pyqtgraph/pyqtgraph.git@pyqtgraph-0.10.0</pre><pre>conda install python=3.7 bitarray contextlib2 cython ipython matplotlib mock nose numba numpy pyqt pyserial pytables pyyaml pyzmq qtpy scipy</pre>On *Windows* additionally run:<pre>conda install pywin32</pre><pre><code>conda install -c bioconda aenum
 conda install -c bioconda/label/cf201901 aenum</code></pre>
 ## *Installing PyDev plugin* 
 Click on Help → Install New Software . Press add and fill the form (name = PyDev, location = http://pydev.org/updates):
