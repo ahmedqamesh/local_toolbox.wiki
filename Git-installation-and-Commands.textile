@@ -51,7 +51,11 @@ The<code>--hard option</code> changes all the files in your working tree to matc
 
 *Problem 3: If it is the last commit this is very straight forward*.
 Simply run:
-git reset HEAD
+<pre><code>git reset HEAD</code></pre>
+
+*Problem 4:  Undo the most recent commit with the command
+<pre><code>git reset --soft HEAD~</code></pre>
+
 # Rebase 
 cd git/bdaq53/
 git status
