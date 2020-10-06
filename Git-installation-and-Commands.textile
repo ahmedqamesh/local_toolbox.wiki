@@ -53,15 +53,20 @@ The<code>--hard option</code> changes all the files in your working tree to matc
 Simply run:
 <pre><code>git reset HEAD</code></pre>
 
-*Problem 4:  Undo the most recent commit with the command
+*Problem 4:  Undo the most recent commit with the command*
 <pre><code>git reset --soft HEAD~</code></pre>
 
+# *Merging and Branching*
+To merge update from one branch [*Mybranch*] to the master branch, simply run:<pre><code>git checkout master ## Switched to branch 'master'
+git merge Mybranch</code></pre>.
+# *Merging with conflict*
+If there are two commits in two separate branches that make different edits to the same line of text<pre><code>git status #This will offer suggestions about what steps you should take next</code></pre>Then edit the changes you want to edit then<pre><code>git add -A
+git commit -m "resolved conflict"</code></pre>.
 # Rebase 
-cd git/bdaq53/
-git status
+git status #This will offer suggestions about what steps you should take next
 git pull development
 git checkout development
- git pull
+git pull
 git status
 git checkout tot_calibration
 git pull
