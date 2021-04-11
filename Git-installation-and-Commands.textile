@@ -61,8 +61,9 @@ To merge update from one branch [*Mybranch*] to the master branch, simply run:<p
 git merge Mybranch</code></pre>.
 To merge update from one branch [*Master*] to the [*development*] branch, simply run:<pre><code>git fetch # so that your local repository gets all the new info from github.
 git checkout development # Switch to branch 'development'
-git merge origin/master #Merge with the master
-git push origin development # push updates</code></pre>.
+git merge origin/master -m "your comment" #Merge with the master
+git push origin development # push updates
+git checkout master # Switch to branch 'master' </code></pre>.
 
 
 # *Merging with conflict*
