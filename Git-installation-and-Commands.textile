@@ -63,14 +63,14 @@ To merge update from one branch [*Master*] to the [*development*] branch, simply
 git checkout development # Switch to branch 'development'
 git merge origin/master -m "your comment" #Merge with the master
 git push origin development # push updates
-git checkout master # Switch to branch 'master' </code></pre>.
-
+git checkout master # Switch to branch 'master' </code></pre>
 
 # *Merging with conflict*
 If there are two commits in two separate branches that make different edits to the same line of text<pre><code>git status #This will offer suggestions about what steps you should take next</code></pre>Then edit the changes you want to edit then<pre><code>git add -A
 git commit -m "resolved conflict"</code></pre>
-# Rebase 
-</code></pre>git status #This will offer suggestions about what steps you should take next
+# *Git rebase* 
+Rebase is one of two Git utilities that specializes in integrating changes from one branch onto another. 
+simply run:<pre><code>git status #This will offer suggestions about what steps you should take next
 git pull development
 git checkout development
 git pull
