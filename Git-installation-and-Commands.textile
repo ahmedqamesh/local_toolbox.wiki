@@ -58,7 +58,7 @@ Simply run:
 
 # *Merging and Branching*
 To merge update from one branch [*Mybranch*] to the master branch, simply run:<pre><code>git checkout master ## Switch to branch 'master'
-git merge Mybranch</code></pre>.
+git merge Mybranch</code></pre>
 To merge update from one branch [*Master*] to the [*development*] branch, simply run:<pre><code>git fetch # so that your local repository gets all the new info from github.
 git checkout development # Switch to branch 'development'
 git merge origin/master -m "your comment" #Merge with the master
@@ -68,9 +68,9 @@ git checkout master # Switch to branch 'master' </code></pre>.
 
 # *Merging with conflict*
 If there are two commits in two separate branches that make different edits to the same line of text<pre><code>git status #This will offer suggestions about what steps you should take next</code></pre>Then edit the changes you want to edit then<pre><code>git add -A
-git commit -m "resolved conflict"</code></pre>.
+git commit -m "resolved conflict"</code></pre>
 # Rebase 
-git status #This will offer suggestions about what steps you should take next
+</code></pre>git status #This will offer suggestions about what steps you should take next
 git pull development
 git checkout development
 git pull
@@ -83,7 +83,5 @@ git rebase --continue
 git mergetool
 git rebase --continue
 git mergetool
-git rebase --continue
-………………….
-To get your work 
-git checkout tdc
+git rebase --continue</code></pre>
+
