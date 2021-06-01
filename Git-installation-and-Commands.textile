@@ -35,6 +35,33 @@ Password for 'https://USERNAME@github.com': <PASSWORD>
 ## Create a new branch named *new_branch*<pre><code>git checkout -b new_branch </code></pre>This command will create the branch for you from your current branch and it will switch you to that branch in a single command.
 ## To list the branches on your repository.<pre><code>git branch</code></pre>
 ## In the future, any commit will go automatically to the new_branch
+# *Merging and Branching*
+To merge update from one branch [*Mybranch*] to the master branch, simply run:<pre><code>git checkout master ## Switch to branch 'master'
+git merge Mybranch</code></pre>
+To merge update from one branch [*Master*] to the [*development*] branch, simply run:<pre><code>git fetch # so that your local repository gets all the new info from github.
+git checkout development # Switch to branch 'development'
+git merge origin/master -m "your comment" #Merge with the master
+git push origin development # push updates
+git checkout master # Switch to branch 'master' </code></pre>
+# *Merging with conflict*
+If there are two commits in two separate branches that make different edits to the same line of text<pre><code>git status #This will offer suggestions about what steps you should take next</code></pre>Then edit the changes you want to edit then<pre><code>git add -A
+git commit -m "resolved conflict"</code></pre>
+# *Git rebase* 
+Rebase is one of two Git utilities that specializes in integrating changes from one branch onto another. 
+simply run:<pre><code>git status #This will offer suggestions about what steps you should take next
+git pull development
+git checkout development
+git pull
+git status
+git checkout tot_calibration
+git pull
+git rebase development
+git mergetool
+git rebase --continue
+git mergetool
+git rebase --continue
+git mergetool
+git rebase --continue</code></pre>
 # *Problems:*
 
 *Problem 1: Force Overwriting local files with the remote files*
@@ -55,33 +82,4 @@ Simply run:
 
 *Problem 4:  Undo the most recent commit with the command*
 <pre><code>git reset --soft HEAD~</code></pre>
-
-# *Merging and Branching*
-To merge update from one branch [*Mybranch*] to the master branch, simply run:<pre><code>git checkout master ## Switch to branch 'master'
-git merge Mybranch</code></pre>
-To merge update from one branch [*Master*] to the [*development*] branch, simply run:<pre><code>git fetch # so that your local repository gets all the new info from github.
-git checkout development # Switch to branch 'development'
-git merge origin/master -m "your comment" #Merge with the master
-git push origin development # push updates
-git checkout master # Switch to branch 'master' </code></pre>
-
-# *Merging with conflict*
-If there are two commits in two separate branches that make different edits to the same line of text<pre><code>git status #This will offer suggestions about what steps you should take next</code></pre>Then edit the changes you want to edit then<pre><code>git add -A
-git commit -m "resolved conflict"</code></pre>
-# *Git rebase* 
-Rebase is one of two Git utilities that specializes in integrating changes from one branch onto another. 
-simply run:<pre><code>git status #This will offer suggestions about what steps you should take next
-git pull development
-git checkout development
-git pull
-git status
-git checkout tot_calibration
-git pull
-git rebase development
-git mergetool
-git rebase --continue
-git mergetool
-git rebase --continue
-git mergetool
-git rebase --continue</code></pre>
 
