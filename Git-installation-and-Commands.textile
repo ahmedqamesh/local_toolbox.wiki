@@ -45,6 +45,10 @@ git checkout master # Switch to branch 'master' </code></pre>
 # *Merging with conflict*
 If there are two commits in two separate branches that make different edits to the same line of text<pre><code>git status #This will offer suggestions about what steps you should take next</code></pre>Then edit the changes you want to edit then<pre><code>git add -A
 git commit -m "resolved conflict"</code></pre>
+# *Moving Merge Requests from GitLab to GitHub* 
+
+<pre><code>git remote add github <repo_url> && git push --mirror github</code></pre>
+
 # *Git rebase* 
 Rebase is one of two Git utilities that specializes in integrating changes from one branch onto another. 
 simply run:<pre><code>git status #This will offer suggestions about what steps you should take next
