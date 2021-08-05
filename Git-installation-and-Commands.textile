@@ -86,3 +86,5 @@ Simply run:
 *Problem 4:  Undo the most recent commit with the command*
 <pre><code>git reset --soft HEAD~</code></pre>
 
+*Problem 5: git revert back to certain commit*
+<pre><code>git reset --hard <SHAsum of your commit></code></pre>
