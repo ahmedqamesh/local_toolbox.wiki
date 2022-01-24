@@ -87,4 +87,4 @@ Simply run:
 <pre><code>git reset --soft HEAD~</code></pre>
 
 *Problem 5: git revert back to certain commit*
-<pre><code>git reset --hard <SHAsum of your commit></code></pre>
+<pre><code>git reset --hard <your commit></code> </pre>
