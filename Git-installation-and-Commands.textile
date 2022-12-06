@@ -52,6 +52,15 @@ From your GitHub account, go to Settings => Developer Settings => Personal Acces
 
 
 
+# *See a list of comments of last N commits*
+<pre><code>git log --oneline -10</code></pre>
+Check out to an older commit
+<pre><code>git ckeckout 3e6bb80</code></pre>
+Get back to the latest commit after checking out a previous commit
+<pre><code>git checkout -</code></pre>
+
+
+
 # *Git rebase* 
 Rebase is one of two Git utilities that specializes in integrating changes from one branch onto another. 
 simply run:<pre><code>git status #This will offer suggestions about what steps you should take next
