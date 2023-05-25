@@ -22,8 +22,10 @@ d. Select the hierarchical block and right click. Select **Create Block Design C
 a. select the sub-block properties and setting the config **ENABLE_DFX** to 1.<br> 
 b. validate the block design.<p align="center"><img width="400" height="300"  src="https://github.com/ahmedqamesh/local_workspace/assets/8536649/579bad2f-cefc-4b1e-b16c-2d5259ef78b3"></p>
 
-5. Add another circuit **shift_right**.<br> 
-a. Right  click on the **Block Design Container** and select **create reconfigurable module**.<br>
+5. **create reconfigurable module**.<br> 
+a. Right  click on the **Block Design Container**.<br> 
+b. Select **create reconfigurable module**. <br> 
+c. Add another circuit **shift_right**.<br>
 * It opens a empty block design with the input and output ports.<br> 
 b. Add Here you can add  **shift_right_led** module.<br> 
 
