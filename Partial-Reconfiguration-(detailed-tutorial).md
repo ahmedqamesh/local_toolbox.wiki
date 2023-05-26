@@ -59,15 +59,14 @@ d. Click **Next**, then choose **automatically create configurations**<p align="
 e. Click **Finish**<br>
 
 10. Implement the Design and Generate the bitstream (Vivado tool will generate several bitstreams, in this example 
-
 <pre><code>
+#left_reg partition 
+mopshub_reconfig.runs/impl_1/mopshub_reconfig_bd_i_partition_shift_left_inst_0_partial.bit #only the dynamic part
+mopshub_reconfig.runs/impl_1/mopshub_reconfig_bd_wrapper.bit # Static and dynamic part
 #right_reg partition
 mopshub_reconfig.runs/child_0_impl_1/mopshub_reconfig_bd_i_partition_shift_right_inst_0_partial.bit
 mopshub_reconfig.runs/child_0_impl_1/mopshub_reconfig_bd_wrapper.bit
 #Empty partition
 mopshub_reconfig.runs/child_1_impl_1/mopshub_reconfig_bd_i_partition_greybox_partial.bit
 mopshub_reconfig.runs/child_1_impl_1/mopshub_reconfig_bd_wrapper.bit
-#left_reg partition
-mopshub_reconfig.runs/impl_1/mopshub_reconfig_bd_i_partition_shift_left_inst_0_partial.bit
-mopshub_reconfig.runs/impl_1/mopshub_reconfig_bd_wrapper.bit
-</code></pre>
+</code></pre>As seen, each dynamic bitstream is accompined by another full bitstream that holds both
