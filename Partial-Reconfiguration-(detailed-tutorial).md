@@ -31,8 +31,8 @@ b. Create a partition boundary to prevent any timing or routing problems. With r
 c. As seen in the previous fig. it is essential to uncheck **IS_SOFT** ( IS_SOFT can cause the partition boundary to not be strictly adhered to).<br>
 d. Check **RESET_AFTER_RECONFIG** ( **RESET_AFTER_RECONFIG** initializes the logic to its initial values after reconfiguration).<br>
 e. Switch **SNAPPING_MODE** to ON (**SNAPPING_MODE** allows Vivado to automatically adjust a region in relation to resource requirements in case a bigger design will replace it).<br>
-f. Create a **DRC report**: to do this, select **Reports** in the menu bar at the top and then **Report DRC**. A window is opening,
-in which the following rules should be activated.
+f. Create a **DRC report**: to do this, select **Reports** in the menu bar at the top and then **Report DRC**. A window will open,
+in which the following rules should be activated (Just choose PR).<p align="center"><img width="400" height="600"  src="https://github.com/ahmedqamesh/local_workspace/assets/8536649/3cba317c-4334-4b3e-b5dc-3d81594a4b4c"></p>
 
 6. **Create reconfigurable module**.<br> 
 a. go back to the top BD and select partition. In the sub-block properties and setting the config **ENABLE_DFX** to 1.<br> 
