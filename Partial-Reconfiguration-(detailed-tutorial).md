@@ -1,4 +1,5 @@
 Partial Reconfiguration (partial reconfiguration) is becoming more and more common in today's FPGA applications. This tutorial is an example to illustrate the operation process of partial reconfiguration.<br>
+The vivado version used here is 2020.2.<br> 
 1. Decide which module you need to treat as a **Reconfiguration Module** and replace it with **another module**.
 * **In our example**: we replaces **_shif_led_right_** (RM) with **_shif_led_left_**.
 > **A Reconfigurable Module (RM)** is the netlist or HDL description that is implemented within a reconfigurable partition.
