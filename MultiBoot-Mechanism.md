@@ -22,16 +22,17 @@ b. If no errors , the update bitstream will be loaded successfully.
 
 # Preparing the Bitstreams for MultiBoot Application. 
 The Bitstream needs some properties to allow multibooting, thus can be included within the constraints file for the gold image while preparing the project:
-Just copy and past the following:<br>
-`set_property BITSTREAM.CONFIG.CONFIGFALLBACK ENABLE [current_design]`
-`set_property BITSTREAM.CONFIG.NEXT_CONFIG_ADDR 0x0400000 [current_design]`
-`set_property BITSTREAM.GENERAL.COMPRESS TRUE [current_design]`
-`set_property BITSTREAM.CONFIG.SPI_BUSWIDTH 1 [current_design]`
+Just copy and past the following:<pre><code>set_property BITSTREAM.CONFIG.CONFIGFALLBACK ENABLE [current_design]
+set_property BITSTREAM.CONFIG.NEXT_CONFIG_ADDR 0x0200000 [current_design]
+set_property BITSTREAM.GENERAL.COMPRESS TRUE [current_design]
+set_property BITSTREAM.CONFIG.SPI_BUSWIDTH 1 [current_design]
+</code></pre>
+
 **Explaination**:<br>
-1. Enable the Fallback option using  `set_property BITSTREAM.CONFIG.CONFIGFALLBACK ENABLE [current_design]`. [This enables loading the default bitstream when configuration attempt fails].
-2. Set the start address (in **WBSTAR** register) for the next configuration image   `set_property BITSTREAM.CONFIG.NEXT_CONFIG_ADDR 0x0200000 [current_design]`. [here We schose exactltly the midpoint of the SPI Flash, You can set this address to any other value depending on your SPI flash size]
-3. Compress the bitstream file `set_property BITSTREAM.GENERAL.COMPRESS [current_design]`.
-4. `set_property BITSTREAM.CONFIG.SPI_BUSWIDTH 1 [current_design]` (By default SPI_BUSWIDTH is x1).
+1. `BITSTREAM.CONFIG.CONFIGFALLBACK ENABLE` enables the Fallback option. [This enables loading the default bitstream when configuration attempt fails].
+2. `BITSTREAM.CONFIG.NEXT_CONFIG_ADDR` sets the start address (in **WBSTAR** register) for the next configuration image. [here We schose exactltly the midpoint of the SPI Flash, You can set this address to any other value depending on your SPI flash size]
+3. `BITSTREAM.GENERAL.COMPRESS` compresses the bitstream file.
+4. `BITSTREAM.CONFIG.SPI_BUSWIDTH` (By default SPI_BUSWIDTH is x1).
 
 ### Sources:<br>
 1. [MultiBoot and Fallback Using ICAP in UltraScale+ FPGAs](https://www.eeweb.com/wp-content/uploads/articles-multiboot-and-fallback-using-icap-in-ultrascale-fpgas.pdf)
