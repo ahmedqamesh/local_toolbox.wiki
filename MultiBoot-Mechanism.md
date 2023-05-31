@@ -1,12 +1,37 @@
-## Basics of MultiBoot and Fallback
-The FPGA application triggers a MultiBoot operation, causing the FPGA to reconfigure from a different bitstream. <br>
-
+# The idea of MultiBooting
+The FPGA application triggers a MultiBoot operation, causing the FPGA to reconfigure from a different bitstream. The fallback functionality allows for system recovery from any failure to load the MultiBoot image, and loads the golden image.<br>
+The solution involves a flash memory that has a reserved areas to store these components:
+1. The golden bitstream (Fallback): stored in the upper address space (0x0) and includes: <br>
+a. Address location specified  **WBSTAR** (Warm Boot Start Address) register.<br>
+b. The Internal PROGRAM (**IPROG**) command. <br>
+2. The MultiBoot bitstream (update) will be stored in <br>
+## MultiBooting Mechanism
 ![Screenshot from 2023-05-31 16-23-58](https://github.com/ahmedqamesh/local_workspace/assets/8536649/8f157af4-db57-4989-a9f1-32b4725d2996)
+1. After powering up, the golden image from address 0x0.
+2. The golden image triggers a MultiBoot operation.
+3. The **IPROG** loads the update bitstream from address stored in **WBSTAR**. 
+4. Check for errors in the configuration:
+a. If configuration logic fails : Fallback occurs and configuration logic pulls **INIT_B** and **DONE** Low >> clears the configuration memory >> restarts the configuration process ( loading the golden bitstream at flash address 0).<br>
+b. If no errors , the update bitstream will be loaded successfully.
 
-**Conditions that Trigger Fallback**:
+
+###  **Conditions that Trigger Fallback**:
 1. **IDCODE error** 
 2. **Cyclic redundancy check (CRC) error**
 3. **Watchdog timer timeout error**
 
+# Preparing the Bitstreams for MultiBoot Application. 
+The Bitstream needs some properties to allow multibooting, thus can be included within the constraints file for the gold image while preparing the project:
+Just copy and past the following:<br>
+`set_property BITSTREAM.CONFIG.CONFIGFALLBACK ENABLE [current_design]`
+`set_property BITSTREAM.CONFIG.NEXT_CONFIG_ADDR 0x0400000 [current_design]`
+`set_property BITSTREAM.GENERAL.COMPRESS TRUE [current_design]`
+`set_property BITSTREAM.CONFIG.SPI_BUSWIDTH 1 [current_design]`
+**Explaination**:<br>
+1. Enable the Fallback option using  `set_property BITSTREAM.CONFIG.CONFIGFALLBACK ENABLE [current_design]`. [This enables loading the default bitstream when configuration attempt fails].
+2. Set the start address (in **WBSTAR** register) for the next configuration image   `set_property BITSTREAM.CONFIG.NEXT_CONFIG_ADDR 0x0200000 [current_design]`. [here We schose exactltly the midpoint of the SPI Flash, You can set this address to any other value depending on your SPI flash size]
+3. Compress the bitstream file `set_property BITSTREAM.GENERAL.COMPRESS [current_design]`.
+4. `set_property BITSTREAM.CONFIG.SPI_BUSWIDTH 1 [current_design]` (By default SPI_BUSWIDTH is x1).
 
-we will be creating two images — one gold image that can be fallen back to, and another which can be overwritten and updated if required in the field.
+### Sources:<br>
+1. [MultiBoot and Fallback Using ICAP in UltraScale+ FPGAs](https://www.eeweb.com/wp-content/uploads/articles-multiboot-and-fallback-using-icap-in-ultrascale-fpgas.pdf)
