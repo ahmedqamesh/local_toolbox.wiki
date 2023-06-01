@@ -34,5 +34,11 @@ set_property BITSTREAM.CONFIG.SPI_BUSWIDTH 1 [current_design]
 3. `BITSTREAM.GENERAL.COMPRESS` compresses the bitstream file.
 4. `BITSTREAM.CONFIG.SPI_BUSWIDTH` (By default SPI_BUSWIDTH is x1). Compared to classical SPI, which only uses one data line, Dual and Quad SPI use 2 and 4 data lines which will increase the data throughput 2 or 4 times.
 
+### Create Memory configuration File
+FPGA configuration files can be written to the Quad-SPI Flash memory (in this version it is FL128SAIF00), and setting the mode jumper [JP1] will cause the FPGA to automatically read a configuration from this device at power on.
+![arty_cfg](https://github.com/ahmedqamesh/local_workspace/assets/8536649/579b4fb2-5065-4fc3-b709-02035458dc6f)
+
+1. An on-board “mode” jumper (JP1) selects whether the FPGA will be programmed by the Quad-SPI flash on power up.
 ### Sources:<br>
 1. [MultiBoot and Fallback Using ICAP in UltraScale+ FPGAs](https://www.eeweb.com/wp-content/uploads/articles-multiboot-and-fallback-using-icap-in-ultrascale-fpgas.pdf)
+
