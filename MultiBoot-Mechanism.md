@@ -32,7 +32,7 @@ set_property BITSTREAM.CONFIG.SPI_BUSWIDTH 1 [current_design]
 1. `BITSTREAM.CONFIG.CONFIGFALLBACK ENABLE` enables the Fallback option. [This enables loading the default bitstream when configuration attempt fails].
 2. `BITSTREAM.CONFIG.NEXT_CONFIG_ADDR` sets the start address (in **WBSTAR** register) for the next configuration image. [here We schose exactltly the midpoint of the SPI Flash, You can set this address to any other value depending on your SPI flash size]
 3. `BITSTREAM.GENERAL.COMPRESS` compresses the bitstream file.
-4. `BITSTREAM.CONFIG.SPI_BUSWIDTH` (By default SPI_BUSWIDTH is x1).
+4. `BITSTREAM.CONFIG.SPI_BUSWIDTH` (By default SPI_BUSWIDTH is x1). Compared to classical SPI, which only uses one data line, Dual and Quad SPI use 2 and 4 data lines which will increase the data throughput 2 or 4 times.
 
 ### Sources:<br>
 1. [MultiBoot and Fallback Using ICAP in UltraScale+ FPGAs](https://www.eeweb.com/wp-content/uploads/articles-multiboot-and-fallback-using-icap-in-ultrascale-fpgas.pdf)
