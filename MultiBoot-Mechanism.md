@@ -6,7 +6,8 @@ a. Address location specified  **WBSTAR** (Warm Boot Start Address) register.<br
 b. The Internal PROGRAM (**IPROG**) command. <br>
 2. The MultiBoot bitstream (update) will be stored in <br>
 ## MultiBooting Mechanism
-![Screenshot from 2023-05-31 16-23-58](https://github.com/ahmedqamesh/local_workspace/assets/8536649/8f157af4-db57-4989-a9f1-32b4725d2996)
+<p align="center"><img src="https://github.com/ahmedqamesh/local_workspace/assets/8536649/8f157af4-db57-4989-a9f1-32b4725d2996"></p>
+
 1. After powering up, the golden image from address 0x0.
 2. The golden image triggers a MultiBoot operation.
 3. The **IPROG** loads the update bitstream from address stored in **WBSTAR**. 
@@ -36,8 +37,7 @@ set_property BITSTREAM.CONFIG.SPI_BUSWIDTH 1 [current_design]
 
 ### Create Memory configuration File
 FPGA configuration files can be written to the Quad-SPI Flash memory (in this version it is FL128SAIF00), and setting the mode jumper [JP1] will cause the FPGA to automatically read a configuration from this device at power on.
-![arty_cfg](https://github.com/ahmedqamesh/local_workspace/assets/8536649/579b4fb2-5065-4fc3-b709-02035458dc6f)
-
+<p align="center"><img width="500" height="300"  src="https://github.com/ahmedqamesh/local_workspace/assets/8536649/579b4fb2-5065-4fc3-b709-02035458dc6f"></p>
 1. An on-board “mode” jumper (JP1) selects whether the FPGA will be programmed by the Quad-SPI flash on power up.
 ### Sources:<br>
 1. [MultiBoot and Fallback Using ICAP in UltraScale+ FPGAs](https://www.eeweb.com/wp-content/uploads/articles-multiboot-and-fallback-using-icap-in-ultrascale-fpgas.pdf)
