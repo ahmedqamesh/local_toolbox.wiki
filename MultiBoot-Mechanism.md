@@ -11,7 +11,7 @@ b. The Internal PROGRAM (**IPROG**) command. <br>
 1. After powering up, the golden image from address 0x0.
 2. The golden image triggers a MultiBoot operation.
 3. The **IPROG** loads the update bitstream from address stored in **WBSTAR**. 
-4. Check for errors in the configuration:
+4. Check for errors in the configuration:<br>
 a. If configuration logic fails : Fallback occurs and configuration logic pulls **INIT_B** and **DONE** Low >> clears the configuration memory >> restarts the configuration process ( loading the golden bitstream at flash address 0).<br>
 b. If no errors , the update bitstream will be loaded successfully.
 
@@ -53,5 +53,6 @@ d. If the size of the golden bitstream is 138Mb (128 MB <138 MB < 265 MB, it nee
 ### Sources:<br>
 1. [MultiBoot and Fallback Using ICAP in UltraScale+ FPGAs](https://www.eeweb.com/wp-content/uploads/articles-multiboot-and-fallback-using-icap-in-ultrascale-fpgas.pdf)
 2. [Spansion S25FL128S Datasheet](https://www.infineon.com/dgdl/Infineon-S25FL128S_S25FL256S_128_Mb_(16_MB)_256_Mb_(32_MB)_3.0V_SPI_Flash_Memory-DataSheet-v18_00-EN.pdf?fileId=8ac78c8c7d0d8da4017d0ecfb6a64a17&utm_source=cypress&utm_medium=referral&utm_campaign=202110_globe_en_all_integration-files)
+3.[MultiBoot with 7 Series FPGAs and SPI](https://docs.xilinx.com/v/u/en-US/xapp1247-multiboot-spi).
 
 
