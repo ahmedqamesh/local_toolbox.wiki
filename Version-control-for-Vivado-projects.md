@@ -6,9 +6,7 @@
 2. Assuming you’ve created a project using the GUI - from the File menu, select **Write Project Tcl**.
 3. Choose a name and location for the output Tcl script file (e.g ‘build.tcl’) and locate it in the project folder (vivado).<br/>
 **Note**: deselect all the options. <br/>
-
-![Screenshot from 2023-07-27 16-36-47](https://github.com/ahmedqamesh/local_workspace/assets/8536649/66c42792-4ceb-44d1-b510-f4b24d8720bc)
-
+<p align="center"><img src="https://github.com/ahmedqamesh/local_workspace/assets/8536649/66c42792-4ceb-44d1-b510-f4b24d8720bc"></p>
 4. Modify the build script!
 a.  replace these lines:
 <pre><code># Set the reference directory for source file relative paths
