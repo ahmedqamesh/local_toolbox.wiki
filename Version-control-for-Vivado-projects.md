@@ -11,21 +11,21 @@
 
 4. Modify the build script!
 a.  replace these lines:
-'''
-
-# Set the reference directory for source file relative paths
+<pre><code># Set the reference directory for source file relative paths
 set origin_dir "."
-# Set the directory path for the original project from where this script was exported`
+# Set the directory path for the original project from where this script was exported
 set orig_proj_dir "[file normalize "$origin_dir/orig-project"]"
 # Create project
-create_project myproject ./myproject`
-'''
-
-
+create_project myproject ./myproject</code></pre>
 With these:
-
-# Set the reference directory to where the script is
+<pre><code># Set the reference directory to where the script is
 set origin_dir [file dirname [info script]]
-
 # Create project
-create_project myproject $origin_dir/myproject
+create_project myproject $origin_dir/myproject</code></pre>
+5. To generate the block design script in Vivado, with the block design open, select File->Export->Export block design. and save this file in the “src/bd” folder and commit it to version control.
+6. At the end of the file build.tcl, add the following lines:
+<pre><code># Create block design
+ source $origin_dir/src/bd/design_1.tcl
+ # Generate the wrapper
+ set design_name [get_bd_designs]
+ make_wrapper -files [get_files $design_name.bd] -top -import</code></pre>
