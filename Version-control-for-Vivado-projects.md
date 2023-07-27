@@ -29,3 +29,4 @@ create_project myproject $origin_dir/myproject</code></pre>
  # Generate the wrapper
  set design_name [get_bd_designs]
  make_wrapper -files [get_files $design_name.bd] -top -import</code></pre>
+7.  Remove all the lines that import the HDL wrapper file and the block design (.bd) file into the project.
