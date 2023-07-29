@@ -7,8 +7,7 @@
 3. Choose a name and location for the output Tcl script file (e.g ‘build.tcl’) and locate it in the project folder (vivado).<br/>
 **Note**: deselect all the options. <br/>
 <p align="center"><img src="https://github.com/ahmedqamesh/local_workspace/assets/8536649/66c42792-4ceb-44d1-b510-f4b24d8720bc"></p>
-4. Modify the build script!
-a.  replace these lines:
+4. Modify the build script by replacing these lines:
 <pre><code># Set the reference directory for source file relative paths
 set origin_dir "."
 # Set the directory path for the original project from where this script was exported
@@ -20,13 +19,16 @@ With these:
 set origin_dir [file dirname [info script]]
 # Create project
 create_project myproject $origin_dir/myproject</code></pre>
+
 5. To generate the block design script in Vivado, with the block design open, select File->Export->Export block design. and save this file in the “src/bd” folder and commit it to version control.
+
 6. At the end of the file build.tcl, add the following lines:
 <pre><code># Create block design
  source $origin_dir/src/bd/design_1.tcl
  # Generate the wrapper
  set design_name [get_bd_designs]
  make_wrapper -files [get_files $design_name.bd] -top -import</code></pre>
+
 7.  Remove all the lines that import the HDL wrapper file and the block design (.bd) file into the project.
 
 ### Sources:
