@@ -3,7 +3,7 @@
 
 ![Screenshot from 2023-07-27 16-33-04](https://github.com/ahmedqamesh/local_workspace/assets/8536649/96cfb77f-b72b-4d6e-8e1e-225cf26cc9a2)
 
-2. Assuming you’ve created a project using the GUI - from the File menu, select **Write Project Tcl**.
+2. Assuming you’ve created a project using the GUI - from the File menu, select **Project >>Write Tcl**.
 3. Choose a name and location for the output Tcl script file (e.g ‘build.tcl’) and locate it in the project folder (vivado).<br/>
 **Note**: deselect all the options. <br/>
 <p align="center"><img src="https://github.com/ahmedqamesh/local_workspace/assets/8536649/66c42792-4ceb-44d1-b510-f4b24d8720bc"></p>
