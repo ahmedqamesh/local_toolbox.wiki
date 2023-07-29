@@ -18,7 +18,7 @@ With these:
 <pre><code># Set the reference directory to where the script is
 set origin_dir [file dirname [info script]]
 # Create project
-create_project myproject $origin_dir/myproject</code></pre>
+create_project ${_xil_proj_name_} $origin_dir/${_xil_proj_name_}</code></pre>
 
 5. To generate the block design script in Vivado, with the block design open, select File->Export->Export block design. and save this file in the “src/bd” folder and commit it to version control.
 
