@@ -10,7 +10,7 @@ b. The Internal PROGRAM (**IPROG**) command. <br>
 
 1. After powering up, the golden image from address 0x0.
 2. The golden image triggers a MultiBoot operation.
-3. The **IPROG** loads the update bitstream from address stored in **WBSTAR**. 
+3. The **IPROG** command loads the update bitstream from address stored in **WBSTAR**. 
 4. Check for errors in the configuration:<br>
 a. If configuration logic fails : Fallback occurs (e.g. Fallback triggered by CRC error)and configuration logic pulls **INIT_B** and **DONE** Low >> clears the configuration memory >> restarts the configuration process ( loading the golden bitstream at flash address 0).<br>
 b. If no errors , the update bitstream will be loaded successfully.
