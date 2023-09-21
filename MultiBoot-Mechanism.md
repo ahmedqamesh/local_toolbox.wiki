@@ -39,16 +39,13 @@ set_property BITSTREAM.CONFIG.SPI_BUSWIDTH 1 [current_design]
 FPGA configuration files can be written to the Quad-SPI Flash memory (in this version it is FL128SAIF00), and setting the mode jumper [JP1] will cause the FPGA to automatically read a configuration from this device at power on.
 <p align="center"><img width="500" height="300"  src="https://github.com/ahmedqamesh/local_workspace/assets/8536649/579b4fb2-5065-4fc3-b709-02035458dc6f"></p>
 1. create the Configuration Memory file in Vivado IDE. Click on Tools >> Generate Memory Configuration File. This will bring up the Write Memory Configuration File dialog box as shown below.
- 
 2. Generate a combined MCS file which contains both images (golden and update)— with the gold image at address 0x0000_0000 and the update image at a specified offset 0x0100_0000.
-
 **Note**: for SPI Dual Quad (x8) Devices, calculating the target address will be as follow<br>
 a. 2x 256 Mb (Megabit) Quad SPI Flash devices is equivalent to  256/8 MB (MegaByte).<br>
 b. Total storage size: 2 * 32 MB = 64 MB<br>
 c. Load addresses: (**Golden**: 0x0000_0000 * 2 = 0x0000_0000, **Update**: 0x0100_0000 * 2 = 0x0200_0000 <br>
 d. If the size of the golden bitstream is 138Mb (128 MB <138 MB < 265 MB, it needs a space of 256 MB in the memory). Lets assume that the update image is of the same size 138 Mb which means that it needs another 265 MB. 
-
-1. An on-board “mode” jumper (JP1) selects whether the FPGA will be programmed by the Quad-SPI flash on power up.
+3. An on-board “mode” jumper (JP1) selects whether the FPGA will be programmed by the Quad-SPI flash on power up.
 
 ### Sources:<br>
 1. [MultiBoot and Fallback Using ICAP in UltraScale+ FPGAs](https://www.eeweb.com/wp-content/uploads/articles-multiboot-and-fallback-using-icap-in-ultrascale-fpgas.pdf)
