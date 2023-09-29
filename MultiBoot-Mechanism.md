@@ -5,6 +5,7 @@ The solution involves a flash memory that has a reserved areas to store these co
 a. Address location specified  **WBSTAR** (Warm Boot Start Address) register.<br>
 b. The Internal PROGRAM (**IPROG**) command. <br>
 2. The MultiBoot bitstream (update) will be stored in <br>
+
 ## MultiBooting Mechanism
 <p align="center"><img src="https://github.com/ahmedqamesh/local_workspace/assets/8536649/8f157af4-db57-4989-a9f1-32b4725d2996"></p>
 
@@ -14,7 +15,6 @@ b. The Internal PROGRAM (**IPROG**) command. <br>
 4. Check for errors in the configuration:<br>
 a. If configuration logic fails : Fallback occurs (e.g. Fallback triggered by CRC error)and configuration logic pulls **INIT_B** and **DONE** Low >> clears the configuration memory >> restarts the configuration process ( loading the golden bitstream at flash address 0).<br>
 b. If no errors , the update bitstream will be loaded successfully.
-
 
 ###  **Conditions that Trigger Fallback**:
 1. **IDCODE error** 
@@ -53,3 +53,5 @@ d. If the size of the golden bitstream is 138Mb (128 MB <138 MB < 265 MB, it nee
 3. [MultiBoot with 7 Series FPGAs and SPI](https://docs.xilinx.com/v/u/en-US/xapp1247-multiboot-spi).
 4. [MicroZed Chronicles: FPGA MultiBoot](https://www.hackster.io/news/microzed-chronicles-fpga-multiboot-1c0a327d5940)
 
+# Validation in Hardware
+`hexedit mopshub_design_32bus_wrapper.bit`
