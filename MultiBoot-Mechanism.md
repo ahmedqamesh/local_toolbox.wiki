@@ -51,18 +51,24 @@ set_property BITSTREAM.CONFIG.SPI_BUSWIDTH 4 [current_design]
 ### Create Memory configuration File
 FPGA configuration files can be written to the Quad-SPI Flash memory (in this version it is FL128SAIF00), and setting the mode jumper [JP1] will cause the FPGA to automatically read a configuration from this device at power on.
 <p align="center"><img width="500" height="300"  src="https://github.com/ahmedqamesh/local_workspace/assets/8536649/579b4fb2-5065-4fc3-b709-02035458dc6f"></p>
-1. create the Configuration Memory file in Vivado IDE. Click on Tools >> Generate Memory Configuration File. This will bring up the Write Memory Configuration File dialog box as shown below.
-2. Generate a combined MCS file which contains both images (golden and update)— with the gold image at address 0x0000_0000 and the update image at a specified offset 0x0100_0000.<br/>
-**Note**: for SPI Dual Quad (x8) Devices, calculating the target address will be as follow<br>
+1. create the Configuration Memory file in Vivado IDE. Click on Tools >> Generate Memory Configuration File. This will bring up the Write Memory Configuration File dialog box as shown below.<br>
+2. Generate a combined MCS file which contains both images (golden and update)— with the gold image at address 0x0000_0000 and the update image at a **specified** offset 0x0100_0000.<br>
+
+**Note** : for SPI Dual Quad (x8) Devices, calculating the target address will be as follow<br>
 a. 2x 256 Mb (Megabit) Quad SPI Flash devices is equivalent to  256/8 MB (MegaByte).<br>
 b. Total storage size: 2 * 32 MB = 64 MB<br>
 c. Load addresses: (**Golden**: 0x0000_0000 * 2 = 0x0000_0000, **Update**: 0x0100_0000 * 2 = 0x0200_0000 <br>
 d. If the size of the golden bitstream is 138Mb (128 MB <138 MB < 265 MB, it needs a space of 256 MB in the memory). Lets assume that the update image is of the same size 138 Mb which means that it needs another 265 MB. 
+
 3. An on-board “mode” jumper (JP1) selects whether the FPGA will be programmed by the Quad-SPI flash on power up.
 
-
 # Validation in Hardware
-`hexedit mopshub_design_32bus_wrapper.bit`
+In order to test that the fallback to the gold image will work if the update image went wrong. A new MCS file includs a corrupted update image will be created.
+1. Corrupt the update image by opening the file in a hex editor (e.g. hexedit in CENTOS)and modifying a value. This will cause the CRC to fail and the device to fall back to the gold image.
+`hexedit mopshub_design_32bus_wrapper_feedback.bit`
+![Screenshot from 2023-09-30 16-08-44](https://github.com/ahmedqamesh/local_workspace/assets/8536649/e51ed308-7a6b-4cb3-9547-eb3a5d14bf3c)
+2. Save the output as mopshub_design_32bus_wrapper_feedback_corrupt.bit
+![Screenshot from 2023-09-30 16-08-52](https://github.com/ahmedqamesh/local_workspace/assets/8536649/001b4284-3cf7-45cc-b3b3-84328dfdbd42)
 
 ### Sources:
 1. [MultiBoot and Fallback Using ICAP in UltraScale+ FPGAs](https://www.eeweb.com/wp-content/uploads/articles-multiboot-and-fallback-using-icap-in-ultrascale-fpgas.pdf)
