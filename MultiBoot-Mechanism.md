@@ -32,8 +32,7 @@ set_property BITSTREAM.CONFIG.NEXT_CONFIG_ADDR 0x0200000 [current_design]
 set_property BITSTREAM.GENERAL.COMPRESS TRUE [current_design]
 set_property BITSTREAM.CONFIG.SPI_BUSWIDTH 4 [current_design]
 </code></pre>
-**Step 2**: Fallback (update) image constraints<br>.
-For the update image, its constraint file should be as below enabling the configuration fallback but without the config address specified.
+**Step 2**: Fallback (update) image constraints<br>For the update image, its constraint file should be as below enabling the configuration fallback but without the config address specified.
 <pre><code>set_property BITSTREAM.CONFIG.CONFIGFALLBACK ENABLE [current_design]
 set_property CONFIG.PROG_MODE INTERNAL [current_project]
 set_property BITSTREAM.CONFIG.NEXT_CONFIG_REBOOT ENABLE [current_design]
