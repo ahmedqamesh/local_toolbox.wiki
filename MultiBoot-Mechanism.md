@@ -64,12 +64,13 @@ d. If the size of the golden bitstream is 138Mb (128 MB <138 MB < 265 MB, it nee
 
 # Validation in Hardware
 In order to test that the fallback to the gold image will work if the update image went wrong. A new MCS file includs a corrupted update image will be created.
-1. Corrupt the update image by opening the file in a hex editor (e.g. hexedit in CENTOS)and modifying a value. This will cause the CRC to fail and the device to fall back to the gold image.
+1. Corrupt the update image by opening the file in a hex editor (e.g. hexedit in CENTOS) and modifying a value. This will cause the CRC to fail and the device to fall back to the gold image.
 `hexedit mopshub_design_32bus_wrapper_feedback.bit`
 <p align="center"><img width="500" height="200"  src="https://github.com/ahmedqamesh/local_workspace/assets/8536649/e51ed308-7a6b-4cb3-9547-eb3a5d14bf3c"></p>
 2. Save the output as mopshub_design_32bus_wrapper_feedback_corrupt.bit
-<p align="center"><img width="500" height="200"  src="https://github.com/ahmedqamesh/local_workspace/assets/8536649/001b4284-3cf7-45cc-b3b3-84328dfdbd42"></p>
 3.  Save the corrupted update bitstream and generate a new flash programming file (.mcs) with this corrupted bitstream.
+<p align="center"><img width="500" height="200"  src="https://github.com/ahmedqamesh/local_workspace/assets/8536649/001b4284-3cf7-45cc-b3b3-84328dfdbd42"></p>
+
 4. You can also view the BOOT_STATUS register in the Vivado tool to verify the design completed fallback successfully:
 a. The BIT10_1 and BIT13_1 flags show that IPROG was attempted, and a CRC_ERROR was detected.
 b. The BIT01_0 flag shows that the fallback bitstream loaded successfully. 
