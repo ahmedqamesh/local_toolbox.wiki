@@ -22,18 +22,32 @@ b. If no errors , the update bitstream will be loaded successfully.
 3. **Watchdog timer timeout error**
 
 # Preparing the Bitstreams for MultiBoot Application. 
-The Bitstream needs some properties to allow multibooting, thus can be included within the constraints file for the gold image while preparing the project:
-Just copy and past the following:<pre><code>set_property BITSTREAM.CONFIG.CONFIGFALLBACK ENABLE [current_design]
+The Bitstream needs some properties to allow multibooting, thus can be included within the constraints file for the gold image and the fallback image while preparing the project.<br>
+**Step 1**: Golden image constraints<br> 
+Within the constraints file for the gold image, we need to enable the fallback option. We also need to provide the location of the update image, which should be attempted to be loaded first.
+<pre><code>set_property BITSTREAM.CONFIG.CONFIGFALLBACK ENABLE [current_design]
+set_property CONFIG.PROG_MODE INTERNAL [current_project]
+set_property BITSTREAM.CONFIG.NEXT_CONFIG_REBOOT ENABLE [current_design]
 set_property BITSTREAM.CONFIG.NEXT_CONFIG_ADDR 0x0200000 [current_design]
 set_property BITSTREAM.GENERAL.COMPRESS TRUE [current_design]
-set_property BITSTREAM.CONFIG.SPI_BUSWIDTH 1 [current_design]
+set_property BITSTREAM.CONFIG.SPI_BUSWIDTH 4 [current_design]
+</code></pre>
+**Step 2**: Fallback (update) image constraints<br>.
+For the update image, its constraint file should be as below enabling the configuration fallback but without the config address specified.
+<pre><code>set_property BITSTREAM.CONFIG.CONFIGFALLBACK ENABLE [current_design]
+set_property CONFIG.PROG_MODE INTERNAL [current_project]
+set_property BITSTREAM.CONFIG.NEXT_CONFIG_REBOOT ENABLE [current_design]
+set_property BITSTREAM.GENERAL.COMPRESS TRUE [current_design]
+set_property BITSTREAM.CONFIG.SPI_BUSWIDTH 4 [current_design]
 </code></pre>
 
 **Explaination**:<br>
 1. `BITSTREAM.CONFIG.CONFIGFALLBACK ENABLE` enables the Fallback option. [This enables loading the default bitstream when configuration attempt fails].
-2. `BITSTREAM.CONFIG.NEXT_CONFIG_ADDR` sets the start address (in **WBSTAR** register) for the next configuration image. [here We schose exactltly the midpoint of the SPI Flash, You can set this address to any other value depending on your SPI flash size]
-3. `BITSTREAM.GENERAL.COMPRESS` compresses the bitstream file.
-4. `BITSTREAM.CONFIG.SPI_BUSWIDTH` (By default SPI_BUSWIDTH is x1). Compared to classical SPI, which only uses one data line, Dual and Quad SPI use 2 and 4 data lines which will increase the data throughput 2 or 4 times.
+2. `CONFIG.PROG_MODE INTERNAL` allwos the FPGA to use an internal configuration mode for configuration. This means that the configuration bitstream is stored within the FPGA itself, and the FPGA will boot and configure itself upon power-up or as directed by external control signals.
+3. `BITSTREAM.CONFIG.NEXT_CONFIG_REBOOT`allows the FPGA  to reboot (restart) itself automatically after loading a new configuration
+4. `BITSTREAM.CONFIG.NEXT_CONFIG_ADDR` sets the start address (in **WBSTAR** register) for the next configuration image. [here We choose exactltly the midpoint of the SPI Flash, You can set this address to any other value depending on your SPI flash size]
+5. `BITSTREAM.GENERAL.COMPRESS` compresses the bitstream file.
+6. `BITSTREAM.CONFIG.SPI_BUSWIDTH` (By default SPI_BUSWIDTH is x1). Compared to classical SPI, which only uses one data line, Dual and Quad SPI use 2 and 4 data lines which will increase the data throughput 2 or 4 times.
 
 ### Create Memory configuration File
 FPGA configuration files can be written to the Quad-SPI Flash memory (in this version it is FL128SAIF00), and setting the mode jumper [JP1] will cause the FPGA to automatically read a configuration from this device at power on.
