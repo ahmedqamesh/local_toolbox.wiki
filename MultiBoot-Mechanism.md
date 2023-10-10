@@ -1,7 +1,7 @@
 # The idea of MultiBooting
 The FPGA application triggers a MultiBoot operation, causing the FPGA to reconfigure from a different bitstream. The fallback functionality allows for system recovery from any failure to load the MultiBoot image, and loads the golden image.<br>
 The solution involves a flash memory that has a reserved areas to store these components:
-1. The golden bitstream (Fallback): stored in the upper address space (0x0) and includes: <br>
+1. The golden bitstream: stored in the upper address space (0x0) and includes: <br>
 a. Address location specified  **WBSTAR** (Warm Boot Start Address) register.<br>
 b. The Internal PROGRAM (**IPROG**) command. <br>
 2. The MultiBoot bitstream (update) will be stored in <br>
