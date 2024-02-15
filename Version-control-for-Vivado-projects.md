@@ -32,5 +32,6 @@ create_project ${_xil_proj_name_} $origin_dir/${_xil_proj_name_}</code></pre>
 
 8.  Remove all the lines that import the HDL wrapper file and the block design (.bd) file into the project. This can be done by commenting out all the (.bd) files in the design (e.g checkRequiredFiles, )
 
+9. Set IP repository paths
 ### Sources:
 [Version control for Vivado projects](https://www.fpgadeveloper.com/2014/08/version-control-for-vivado-projects.html/)
