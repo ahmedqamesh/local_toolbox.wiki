@@ -26,8 +26,12 @@ create_project ${_xil_proj_name_} $origin_dir/${_xil_proj_name_}</code></pre>
 7. At the end of the file build.tcl, add the following lines:
 <pre><code># Create block design
  source $origin_dir/src/bd/design_1.tcl
+ after 2000
  # Generate the wrapper
  set design_name [get_bd_designs]
+ after 2000
+open_bd_design $origin_dir/src/bd/$design_name.bd 
+regenerate_bd_layout
  make_wrapper -files [get_files $design_name.bd] -top -import</code></pre>
 
 8.  Remove all the lines that import the HDL wrapper file and the block design (.bd) file into the project. This can be done by commenting out all the (.bd) files in the design (e.g checkRequiredFiles, )
