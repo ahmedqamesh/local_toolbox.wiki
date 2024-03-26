@@ -19,6 +19,7 @@ With these:
 set origin_dir [file dirname [info script]]
 # Create project
 create_project ${_xil_proj_name_} $origin_dir/${_xil_proj_name_}</code></pre>
+
 5. Edit the path of all the files after copying it to the directory<code>"$origin_dir/src/hdl/</code>.
 6. Remove all the lines that import the HDL wrapper file and the block design (.bd) file into the project. This can be done by commenting out all the (.bd) files in the design (e.g checkRequiredFiles)
 7. To generate the block design script in Vivado, with the block design open, select File->Export->Export block design. and save this file in the “src/bd” folder and commit it to version control.
