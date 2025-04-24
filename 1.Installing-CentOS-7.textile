@@ -1,4 +1,5 @@
-Host CMS-PC
+<pre><code>
+</code></pre>Host CMS-PC
     HostName cms-srv01.ipe.kit.edu
     User lab
     ForwardX11 yes
