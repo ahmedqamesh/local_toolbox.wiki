@@ -15,6 +15,15 @@ sudo chown mysql:mysql /var/run/mysqld
 ```sql
 SELECT VERSION();
 ```
+6. Create the database
+```sql
+-- List all databases on the server
+SHOW DATABASES;
+-- create my own DATABASE
+CREATE DATABASE mydatabase;
+-- Use your target database
+USE mydatabase;
+```
 ## Load CSV into MySQL
 ```sql
 LOAD DATA LOCAL INFILE '/home/aq/git/local_toolbox/sql_project/data_set/movie-data.csv'
