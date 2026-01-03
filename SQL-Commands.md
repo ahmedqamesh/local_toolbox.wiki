@@ -15,9 +15,14 @@ sudo chown mysql:mysql /var/run/mysqld
 ```sql
 SELECT VERSION();
 ```
+## Load CSV into MySQL
+```sql
+LOAD DATA LOCAL INFILE '/home/user/students.csv'
+SELECT *
+FROM `projectID.movie_data.movies`
 
+```
 ## Data cleaning with SQL 
-
 
 1.  Select SQL queries
 ```sql
