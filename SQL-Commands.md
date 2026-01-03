@@ -17,7 +17,7 @@ SELECT VERSION();
 ```
 ## Load CSV into MySQL
 ```sql
-LOAD DATA LOCAL INFILE '/home/user/students.csv'
+LOAD DATA LOCAL INFILE '/home/aq/git/local_toolbox/sql_project/data_set/movie-data.csv'
 SELECT *
 FROM `projectID.movie_data.movies`
 
