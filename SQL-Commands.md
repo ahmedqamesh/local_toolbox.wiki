@@ -2,12 +2,15 @@
 ```bash
 sudo apt update
 sudo apt install mysql-server
+# create MySQL runtime directory for the socket
+sudo mkdir -p /var/run/mysqld
+sudo chown mysql:mysql /var/run/mysqld
 ```
 ## Start and Check MySQL Service
 1. Start MySQL `sudo systemctl start mysql`
 2. Enable at boot `sudo systemctl enable mysql`
 3. Verify status `sudo systemctl status mysql`
-4. Log In to MySQL `mysql -u root -p`
+4. Log In to MySQL `sudo mysql` 
 5. Verify You Are Running Real MySQL
 ```sql
 SELECT VERSION();
