@@ -1,25 +1,20 @@
-## Data cleaning with SQL
+# Install MySQL 
 ```bash
 sudo apt update
-sudo apt install sqlite3
+sudo apt install mysql-server
 ```
-## Create & Open a Database
-```
-sqlite3 mydatabase.db
-```
-# Basic SQL Usage
+## Start and Check MySQL Service
+1. Start MySQL `sudo systemctl start mysql`
+2. Enable at boot `sudo systemctl enable mysql`
+3. Verify status `sudo systemctl status mysql`
+4. Log In to MySQL `mysql -u root -p`
+5. Verify You Are Running Real MySQL
 ```sql
-CREATE TABLE students (
-  id INTEGER PRIMARY KEY,
-  name TEXT,
-  grade INTEGER
-);
-
-
-INSERT INTO students VALUES (1, 'Ahmed', 90);
-SELECT * FROM students;
+SELECT VERSION();
 ```
-## Data cleaning with SQL
+
+## Data cleaning with SQL 
+
 
 1.  Select SQL queries
 ```sql
