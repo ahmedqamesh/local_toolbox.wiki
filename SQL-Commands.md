@@ -4,6 +4,7 @@
 # Check if MySQL is installed:
 sudo apt update
 sudo apt install mysql-server -y
+snap install mysql-workbench-community
 ```
 2. Start and Check MySQL Service
 ```bash
