@@ -1,21 +1,26 @@
-# Install MySQL 
+# InstalL [MySQL](https://dev.mysql.com/downloads/installer/)
+1. Install
 ```bash
+# Check if MySQL is installed:
 sudo apt update
-sudo apt install mysql-server
+sudo apt install mysql-server -y
+```
+2. Start and Check MySQL Service
+```bash
 # create MySQL runtime directory for the socket
 sudo mkdir -p /var/run/mysqld
 sudo chown mysql:mysql /var/run/mysqld
+
+# Start and enable MySQL:
+sudo systemctl start mysql
+sudo systemctl enable mysql
+sudo systemctl status mysql
+
+# Run MySQL
+mysql -u root -p --socket=/var/run/mysqld/mysqld.sock
 ```
-## Start and Check MySQL Service
-1. Start MySQL `sudo systemctl start mysql`
-2. Enable at boot `sudo systemctl enable mysql`
-3. Verify status `sudo systemctl status mysql`
-4. Log In to MySQL `sudo mysql` 
-5. Verify You Are Running Real MySQL
-```sql
-SELECT VERSION();
-```
-6. Create the database
+
+3. Create the database
 ```sql
 -- List all databases on the server
 SHOW DATABASES;
