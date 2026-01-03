@@ -20,6 +20,14 @@ sudo systemctl status mysql
 # Run MySQL
 mysql -u root -p --socket=/var/run/mysqld/mysqld.sock
 ```
+# Using the Import Wizard (Creates the Table Automatically)
+1. In the Schemas tab on the left, right-click on mydatabase.
+2. Select **Table Data Import Wizard**.
+3. Select File: Browse to /home/aq/git/local_toolbox/sql_project/movie-data.csv.
+4. Destination: Choose "Create new table" and ensure the name is set to movies.
+5. Configure Import: The wizard will show a preview. It automatically detects your column names (headers) and data types (e.g., INT, TEXT).
+6. Click Next and then Finish. The table will be created and the data imported simultaneously. 
+
 
 3. Create the database
 ```sql
